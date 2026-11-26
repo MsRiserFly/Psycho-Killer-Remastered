@@ -33,6 +33,7 @@ metadata/_custom_type_script = "uid://c5nni5thhfeew"
 
 [node name="InteractiveChoiceArea2D" type="Area2D" parent="." unique_id=861819489]
 script = ExtResource("2_axuwj")
+next_choiced_scene = "uid://cac2iwq5fm1xh"
 metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="InteractiveChoiceArea2D" unique_id=1722538946]

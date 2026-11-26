@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c2a6iys3q5jpe"
+path="res://.godot/imported/WOODS - WHATSHEUP2.mp3-9f38a72a7a7b9f470d3860c7e6832490.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/WOODS/WOODS - WHATSHEUP2.mp3"
+dest_files=["res://.godot/imported/WOODS - WHATSHEUP2.mp3-9f38a72a7a7b9f470d3860c7e6832490.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

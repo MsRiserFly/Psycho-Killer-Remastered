@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c5e4tyuwfbw61"
+path="res://.godot/imported/TUTORIA - DOORSCANB.mp3-e6f01a272f72834fe7c1a3623e04d901.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/TUTORIA/TUTORIA - DOORSCANB.mp3"
+dest_files=["res://.godot/imported/TUTORIA - DOORSCANB.mp3-e6f01a272f72834fe7c1a3623e04d901.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

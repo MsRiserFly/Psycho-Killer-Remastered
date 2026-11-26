@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b8it2jqeygk56"
+path="res://.godot/imported/TUTORIA - WELCOME2PK.mp3-d604d45a05d3efed60b77af41f2d4380.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/TUTORIA/TUTORIA - WELCOME2PK.mp3"
+dest_files=["res://.godot/imported/TUTORIA - WELCOME2PK.mp3-d604d45a05d3efed60b77af41f2d4380.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

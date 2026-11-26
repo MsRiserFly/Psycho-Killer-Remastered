@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cvom6nr651jwp"
+path="res://.godot/imported/CUT - LAUGHFX.mp3-2cd82ce3c55a120580747aee54446f7c.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/CUT/CUT - LAUGHFX.mp3"
+dest_files=["res://.godot/imported/CUT - LAUGHFX.mp3-2cd82ce3c55a120580747aee54446f7c.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://5fw3b8yn8uhe"
+path="res://.godot/imported/KILLER - LYNCHPK.mp3-f54b2d2376dfe0ed559f22bb29ebfa96.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/KILLER/KILLER - LYNCHPK.mp3"
+dest_files=["res://.godot/imported/KILLER - LYNCHPK.mp3-f54b2d2376dfe0ed559f22bb29ebfa96.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

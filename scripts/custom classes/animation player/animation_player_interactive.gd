@@ -8,19 +8,27 @@ func _ready() -> void:
 		animation_finished.connect(_on_animationplayer_finished)
 	
 	
-	if get_animation_list().size() > 0:
-		if get_animation_list()[0] == "RESET":
-			#(get_animation_list()[1])
-			autoplay = get_animation_list()[1]
-		else:
-			#(get_animation_list()[0])
-			autoplay = get_animation_list()[0]
+	#if get_animation_list().size() > 0:
+		#if get_animation_list()[0] == 'RESET':
+			#print('Animation reset found')
+		#if get_animation_list().size() > 1:
+			#if get_animation_list()[1] == 'RESET':
+				#print('Animation reset found')
+			#if get_animation_list().size() > 2:
+				#if get_animation_list()[2] == 'RESET':
+						#print('Animation reset found')
+			#i could use for loop?
+	
+	for n in get_animation_list():
+		if n == "RESET":
+			print('Animation reset found in ', get_tree().current_scene.scene_file_path)
+			
 	
 	
 func _on_animationplayer_finished(anim_name: StringName):
 	if next_scene_path_animationplayer:
 		get_tree().change_scene_to_file(next_scene_path_animationplayer)
 
-func _unhandled_input(event: InputEvent) -> void:
-	if event.is_action_pressed('ui_accept'):
-		animation_finished.emit(current_animation)
+#func _unhandled_input(event: InputEvent) -> void:
+	#if event.is_action_pressed('ui_accept'):
+		#animation_finished.emit(current_animation)

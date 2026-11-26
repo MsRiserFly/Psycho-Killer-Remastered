@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dqisppsix6k5u"]
+
+[ext_resource type="Texture2D" uid="uid://bl3485ppqrwsp" path="res://assets/animated sprites/MGDOORIN/MGDOORIN_01.png" id="1_85yrg"]
+[ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://scripts/custom classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="2_oob2c"]
+
+[node name="CarDoor" type="TextureRect" unique_id=2131542423]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_85yrg")
+
+[node name="left" type="Area2D" parent="." unique_id=1003322045]
+position = Vector2(12, 7)
+script = ExtResource("2_oob2c")
+next_choiced_scene = "uid://cac2iwq5fm1xh"
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="left arrow" type="CollisionPolygon2D" parent="left" unique_id=2122845667]
+polygon = PackedVector2Array(72, 567, 70, 533, 11, 586, 70, 636, 71, 604, 130, 602, 131, 566)

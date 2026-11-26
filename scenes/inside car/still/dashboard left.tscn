@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://cw81oxk2ae0ql"]
+
+[ext_resource type="Texture2D" uid="uid://cafnsirjw2b4b" path="res://assets/animated sprites/DASHLEFT/DASHLEFT_01.png" id="1_51esb"]
+[ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://scripts/custom classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="2_imwq3"]
+[ext_resource type="AudioStream" uid="uid://chssiwg4c7rxk" path="res://assets/audio/Various/TOWNMAPS.mp3" id="3_kpxal"]
+[ext_resource type="Script" uid="uid://cfkaopcykwufx" path="res://scripts/custom classes/interactive choice area2d/examining objects area2d.gd" id="3_sw3ts"]
+[ext_resource type="AudioStream" uid="uid://dxymtwmdpdlwj" path="res://assets/audio/Various/RACBOOK.mp3" id="4_vyc3x"]
+
+[node name="TextureRect" type="TextureRect" unique_id=1443867544]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_51esb")
+
+[node name="map" type="Area2D" parent="." unique_id=2026002551]
+script = ExtResource("3_sw3ts")
+selected_audio_file = ExtResource("3_kpxal")
+metadata/_custom_type_script = "uid://cfkaopcykwufx"
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="map" unique_id=560769143]
+polygon = PackedVector2Array(47, 395, -20, 469, -13, 613, 170, 504, 137, 422)
+
+[node name="blue white book" type="Area2D" parent="." unique_id=1237414692]
+script = ExtResource("3_sw3ts")
+selected_audio_file = ExtResource("4_vyc3x")
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="blue white book" unique_id=1469964924]
+polygon = PackedVector2Array(623, 351, 206, 283, 343, 106, 766, 143)
+
+[node name="right" type="Area2D" parent="." unique_id=156632843]
+position = Vector2(15, -1)
+script = ExtResource("2_imwq3")
+next_choiced_scene = "uid://cac2iwq5fm1xh"
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="right arrow" type="CollisionPolygon2D" parent="right" unique_id=137164221]
+polygon = PackedVector2Array(188, 568, 189, 601, 248, 603, 250, 637, 310, 585, 250, 530, 248, 567)

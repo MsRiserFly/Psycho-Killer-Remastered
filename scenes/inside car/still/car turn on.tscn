@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://vg561pbwfwsh"]
+
+[ext_resource type="Texture2D" uid="uid://b7rmkc4d0xu06" path="res://assets/animated sprites/MGTURNKEY/MGTURNKEY_01.png" id="1_xg6dt"]
+[ext_resource type="Script" uid="uid://b30nr52lxsfu5" path="res://scripts/custom classes/animation player/animation_player_interactive.gd" id="2_4uktd"]
+[ext_resource type="AnimationLibrary" uid="uid://bhm665genenpx" path="res://resources/animationplayer/.res" id="2_vxx70"]
+[ext_resource type="PackedScene" uid="uid://s06gedxnavu3" path="res://scenes/transition scene/amiga transition canvas layer.tscn" id="4_tt2h6"]
+
+[node name="CarTurnOn" type="TextureRect" unique_id=590509140]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_xg6dt")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1010872034]
+libraries/ = ExtResource("2_vxx70")
+autoplay = &"transition black to color"
+script = ExtResource("2_4uktd")
+next_scene_path_animationplayer = "res://scenes/inside car/still/after turning car on/escape ending.tscn"
+metadata/_custom_type_script = "uid://b30nr52lxsfu5"
+
+[node name="CanvasLayer" parent="." unique_id=261963564 instance=ExtResource("4_tt2h6")]

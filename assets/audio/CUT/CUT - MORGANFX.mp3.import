@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://chyj3whsd0rhi"
+path="res://.godot/imported/CUT - MORGANFX.mp3-25ad84e2884bb67fadd2fd06fccff696.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/CUT/CUT - MORGANFX.mp3"
+dest_files=["res://.godot/imported/CUT - MORGANFX.mp3-25ad84e2884bb67fadd2fd06fccff696.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
