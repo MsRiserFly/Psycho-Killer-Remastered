@@ -1,0 +1,50 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bfw1g2c6i76ck"]
+
+[ext_resource type="Texture2D" uid="uid://ckl8fw807du3t" path="res://assets/animated sprites/UP2BWLA/UP2BWLA_01.png" id="1_8sptj"]
+[ext_resource type="Texture2D" uid="uid://0fihplht4kaf" path="res://assets/animated sprites/UP2BWLA/UP2BWLA_02.png" id="2_byl1f"]
+[ext_resource type="Texture2D" uid="uid://c25blchimyimo" path="res://assets/animated sprites/UP2BWLA/UP2BWLA_03.png" id="3_ki76l"]
+[ext_resource type="Texture2D" uid="uid://bjjox0el6q4be" path="res://assets/animated sprites/UP2BWLA/UP2BWLA_04.png" id="4_2smkd"]
+[ext_resource type="Texture2D" uid="uid://4hyroeld24uv" path="res://assets/animated sprites/UP2BWLA/UP2BWLA_05.png" id="5_ynlfx"]
+[ext_resource type="Texture2D" uid="uid://da0sl2pca36ft" path="res://assets/animated sprites/UP2BWLA/UP2BWLA_06.png" id="6_dk0gf"]
+[ext_resource type="Texture2D" uid="uid://biemcy6ih3m5a" path="res://assets/animated sprites/UP2BWLA/UP2BWLA_07.png" id="7_qac2c"]
+[ext_resource type="Texture2D" uid="uid://k3i0o02nbyc0" path="res://assets/animated sprites/UP2BWLA/UP2BWLA_08.png" id="8_802rs"]
+[ext_resource type="Texture2D" uid="uid://bw82uiwegm6ha" path="res://assets/animated sprites/UP2BWLA/UP2BWLA_09.png" id="9_3r7r3"]
+[ext_resource type="Texture2D" uid="uid://brbu65osb623g" path="res://assets/animated sprites/UP2BWLA/UP2BWLA_10.png" id="10_p4d11"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_8sptj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_byl1f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_ki76l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_2smkd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_ynlfx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_dk0gf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_qac2c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_802rs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_3r7r3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_p4d11")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

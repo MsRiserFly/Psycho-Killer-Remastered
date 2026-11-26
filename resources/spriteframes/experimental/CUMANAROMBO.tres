@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://ckc73luandh24"]
+
+[ext_resource type="Texture2D" uid="uid://bj3yddsr2scpq" path="res://assets/animated sprites/CUMANAROMBO/CUMANAROMBO_01.png" id="1_5thax"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_5thax")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

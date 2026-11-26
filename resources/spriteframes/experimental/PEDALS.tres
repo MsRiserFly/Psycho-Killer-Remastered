@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bv8oliqghmf08"]
+
+[ext_resource type="Texture2D" uid="uid://br1iqjn5f56vy" path="res://assets/animated sprites/PEDALS/PEDALS_01.png" id="1_eswhx"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_eswhx")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 1.0
+}]

@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bjqdtplmoi4fb"]
+
+[ext_resource type="Texture2D" uid="uid://cc68jqb6d0uas" path="res://assets/animated sprites/FERNT/FERNT_01.png" id="1_fy6fg"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_fy6fg")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

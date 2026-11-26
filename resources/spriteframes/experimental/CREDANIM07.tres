@@ -1,0 +1,70 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://curgr6soseeto"]
+
+[ext_resource type="Texture2D" uid="uid://cb7j2upp1htc7" path="res://assets/animated sprites/CREDANIM07/CREDANIM07_01.png" id="1_8oesb"]
+[ext_resource type="Texture2D" uid="uid://cimv15s1kbn8o" path="res://assets/animated sprites/CREDANIM07/CREDANIM07_02.png" id="2_udpx5"]
+[ext_resource type="Texture2D" uid="uid://bws0v32ujyjj5" path="res://assets/animated sprites/CREDANIM07/CREDANIM07_03.png" id="3_ffr3h"]
+[ext_resource type="Texture2D" uid="uid://bcxrnrsv42nmh" path="res://assets/animated sprites/CREDANIM07/CREDANIM07_04.png" id="4_6mahk"]
+[ext_resource type="Texture2D" uid="uid://ciytj17byoixa" path="res://assets/animated sprites/CREDANIM07/CREDANIM07_05.png" id="5_1e544"]
+[ext_resource type="Texture2D" uid="uid://dkkyrvwgnq6bu" path="res://assets/animated sprites/CREDANIM07/CREDANIM07_06.png" id="6_06hhu"]
+[ext_resource type="Texture2D" uid="uid://gflwve3xhr83" path="res://assets/animated sprites/CREDANIM07/CREDANIM07_07.png" id="7_v76qx"]
+[ext_resource type="Texture2D" uid="uid://souocpn80rn3" path="res://assets/animated sprites/CREDANIM07/CREDANIM07_08.png" id="8_pv40c"]
+[ext_resource type="Texture2D" uid="uid://baxqnfklb7hyp" path="res://assets/animated sprites/CREDANIM07/CREDANIM07_09.png" id="9_0l8a2"]
+[ext_resource type="Texture2D" uid="uid://cwndddyo5j0lv" path="res://assets/animated sprites/CREDANIM07/CREDANIM07_10.png" id="10_vv85w"]
+[ext_resource type="Texture2D" uid="uid://crvn7is2t5ys3" path="res://assets/animated sprites/CREDANIM07/CREDANIM07_11.png" id="11_yetyd"]
+[ext_resource type="Texture2D" uid="uid://dsnd2qjux3fjw" path="res://assets/animated sprites/CREDANIM07/CREDANIM07_12.png" id="12_1vwp0"]
+[ext_resource type="Texture2D" uid="uid://c8w6i26ofvtgn" path="res://assets/animated sprites/CREDANIM07/CREDANIM07_13.png" id="13_4f4c1"]
+[ext_resource type="Texture2D" uid="uid://bubc3flatsopm" path="res://assets/animated sprites/CREDANIM07/CREDANIM07_14.png" id="14_dvynx"]
+[ext_resource type="Texture2D" uid="uid://bvtqo40bvavc3" path="res://assets/animated sprites/CREDANIM07/CREDANIM07_15.png" id="15_c2mm1"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_8oesb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_udpx5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_ffr3h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_6mahk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_1e544")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_06hhu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_v76qx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_pv40c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_0l8a2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_vv85w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_yetyd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_1vwp0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_4f4c1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_dvynx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_c2mm1")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

@@ -1,0 +1,70 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://c7wov3sa6ni31"]
+
+[ext_resource type="Texture2D" uid="uid://bgsfk23mib0mx" path="res://assets/animated sprites/TRAINCUMIN/TRAINCUMIN_01.png" id="1_1pu0l"]
+[ext_resource type="Texture2D" uid="uid://b1yqpjl5pjcmm" path="res://assets/animated sprites/TRAINCUMIN/TRAINCUMIN_02.png" id="2_5xis0"]
+[ext_resource type="Texture2D" uid="uid://biy7nvi1mqt12" path="res://assets/animated sprites/TRAINCUMIN/TRAINCUMIN_03.png" id="3_fb3tx"]
+[ext_resource type="Texture2D" uid="uid://dexvx1s28tdei" path="res://assets/animated sprites/TRAINCUMIN/TRAINCUMIN_04.png" id="4_ptq1l"]
+[ext_resource type="Texture2D" uid="uid://bdx0eouahimhj" path="res://assets/animated sprites/TRAINCUMIN/TRAINCUMIN_05.png" id="5_xr3y1"]
+[ext_resource type="Texture2D" uid="uid://dvj562lgygr06" path="res://assets/animated sprites/TRAINCUMIN/TRAINCUMIN_06.png" id="6_xn5js"]
+[ext_resource type="Texture2D" uid="uid://dgr363a64axxc" path="res://assets/animated sprites/TRAINCUMIN/TRAINCUMIN_07.png" id="7_sdp6x"]
+[ext_resource type="Texture2D" uid="uid://dlbewcbfrxbtk" path="res://assets/animated sprites/TRAINCUMIN/TRAINCUMIN_08.png" id="8_4nme0"]
+[ext_resource type="Texture2D" uid="uid://cbdgpgu8g8oe6" path="res://assets/animated sprites/TRAINCUMIN/TRAINCUMIN_09.png" id="9_7dv6g"]
+[ext_resource type="Texture2D" uid="uid://cxgm37v6p1h23" path="res://assets/animated sprites/TRAINCUMIN/TRAINCUMIN_10.png" id="10_l34xw"]
+[ext_resource type="Texture2D" uid="uid://db8r56ori2kjt" path="res://assets/animated sprites/TRAINCUMIN/TRAINCUMIN_11.png" id="11_rmrjj"]
+[ext_resource type="Texture2D" uid="uid://c0px6kkjqyukb" path="res://assets/animated sprites/TRAINCUMIN/TRAINCUMIN_12.png" id="12_0jofe"]
+[ext_resource type="Texture2D" uid="uid://fgp6qgxkw2ws" path="res://assets/animated sprites/TRAINCUMIN/TRAINCUMIN_13.png" id="13_xrbgm"]
+[ext_resource type="Texture2D" uid="uid://v3eicmxuevgh" path="res://assets/animated sprites/TRAINCUMIN/TRAINCUMIN_14.png" id="14_q0fpq"]
+[ext_resource type="Texture2D" uid="uid://cdh047pqbygpu" path="res://assets/animated sprites/TRAINCUMIN/TRAINCUMIN_15.png" id="15_ewnmg"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_1pu0l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_5xis0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_fb3tx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ptq1l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_xr3y1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_xn5js")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_sdp6x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_4nme0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_7dv6g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_l34xw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_rmrjj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_0jofe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_xrbgm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_q0fpq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_ewnmg")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

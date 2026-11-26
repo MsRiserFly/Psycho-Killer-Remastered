@@ -1,0 +1,70 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dy2thcwh6o5fh"]
+
+[ext_resource type="Texture2D" uid="uid://5vdeff5j7xrc" path="res://assets/animated sprites/CHARGERANIM/CHARGERANIM_01.png" id="1_1rums"]
+[ext_resource type="Texture2D" uid="uid://cf1t64js8o68e" path="res://assets/animated sprites/CHARGERANIM/CHARGERANIM_02.png" id="2_dyauq"]
+[ext_resource type="Texture2D" uid="uid://pq6hwq0vnwwt" path="res://assets/animated sprites/CHARGERANIM/CHARGERANIM_03.png" id="3_0q178"]
+[ext_resource type="Texture2D" uid="uid://bybx5nrsn4mgq" path="res://assets/animated sprites/CHARGERANIM/CHARGERANIM_04.png" id="4_mug4t"]
+[ext_resource type="Texture2D" uid="uid://dppcc70br5jgh" path="res://assets/animated sprites/CHARGERANIM/CHARGERANIM_05.png" id="5_1vekl"]
+[ext_resource type="Texture2D" uid="uid://dsr6ghgggo3mk" path="res://assets/animated sprites/CHARGERANIM/CHARGERANIM_06.png" id="6_ikrbt"]
+[ext_resource type="Texture2D" uid="uid://cmqmycyf2i8ch" path="res://assets/animated sprites/CHARGERANIM/CHARGERANIM_07.png" id="7_p8n77"]
+[ext_resource type="Texture2D" uid="uid://cc8fn5hnqfnyj" path="res://assets/animated sprites/CHARGERANIM/CHARGERANIM_08.png" id="8_2slgo"]
+[ext_resource type="Texture2D" uid="uid://dlpk0jfo4vnjr" path="res://assets/animated sprites/CHARGERANIM/CHARGERANIM_09.png" id="9_gl552"]
+[ext_resource type="Texture2D" uid="uid://dpaje2d0v6vaw" path="res://assets/animated sprites/CHARGERANIM/CHARGERANIM_10.png" id="10_grn7c"]
+[ext_resource type="Texture2D" uid="uid://diadhih278aph" path="res://assets/animated sprites/CHARGERANIM/CHARGERANIM_11.png" id="11_kjep0"]
+[ext_resource type="Texture2D" uid="uid://cfsx66j70yomr" path="res://assets/animated sprites/CHARGERANIM/CHARGERANIM_12.png" id="12_543i5"]
+[ext_resource type="Texture2D" uid="uid://kl50he81we3p" path="res://assets/animated sprites/CHARGERANIM/CHARGERANIM_13.png" id="13_nvuuk"]
+[ext_resource type="Texture2D" uid="uid://b53nb6hlkxgpp" path="res://assets/animated sprites/CHARGERANIM/CHARGERANIM_14.png" id="14_tt1xf"]
+[ext_resource type="Texture2D" uid="uid://cpsg4xahm3oxx" path="res://assets/animated sprites/CHARGERANIM/CHARGERANIM_15.png" id="15_atvxa"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_1rums")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_dyauq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_0q178")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_mug4t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_1vekl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_ikrbt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_p8n77")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_2slgo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_gl552")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_grn7c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_kjep0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_543i5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_nvuuk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_tt1xf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_atvxa")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cyrhb8f754lmn"]
+
+[ext_resource type="Texture2D" uid="uid://cpoqtubhpsdvp" path="res://assets/animated sprites/ENTRANCE/ENTRANCE_01.png" id="1_rlhfj"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_rlhfj")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

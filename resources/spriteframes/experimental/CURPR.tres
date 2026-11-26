@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://b10wpf3m0urb6"]
+
+[ext_resource type="Texture2D" uid="uid://by4affjp3qdvn" path="res://assets/animated sprites/CURPR/CURPR_01.png" id="1_si2nm"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_si2nm")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

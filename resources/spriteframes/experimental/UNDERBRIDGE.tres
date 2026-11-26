@@ -1,0 +1,70 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://7fdknttul4os"]
+
+[ext_resource type="Texture2D" uid="uid://datnh1656ciqi" path="res://assets/animated sprites/UNDERBRIDGE/UNDERBRIDGE_01.png" id="1_0jl1m"]
+[ext_resource type="Texture2D" uid="uid://dt0wtmcbbrbkv" path="res://assets/animated sprites/UNDERBRIDGE/UNDERBRIDGE_02.png" id="2_qsn4n"]
+[ext_resource type="Texture2D" uid="uid://bwehl78wkndnt" path="res://assets/animated sprites/UNDERBRIDGE/UNDERBRIDGE_03.png" id="3_hmlar"]
+[ext_resource type="Texture2D" uid="uid://utcw0ggvr7er" path="res://assets/animated sprites/UNDERBRIDGE/UNDERBRIDGE_04.png" id="4_8mhoh"]
+[ext_resource type="Texture2D" uid="uid://bdqwp4wbjax2t" path="res://assets/animated sprites/UNDERBRIDGE/UNDERBRIDGE_05.png" id="5_p4rpq"]
+[ext_resource type="Texture2D" uid="uid://cbkq1gg6sfxpk" path="res://assets/animated sprites/UNDERBRIDGE/UNDERBRIDGE_06.png" id="6_t3paq"]
+[ext_resource type="Texture2D" uid="uid://dstbveguybf6c" path="res://assets/animated sprites/UNDERBRIDGE/UNDERBRIDGE_07.png" id="7_utqi5"]
+[ext_resource type="Texture2D" uid="uid://cmehfidstlh3c" path="res://assets/animated sprites/UNDERBRIDGE/UNDERBRIDGE_08.png" id="8_4f8vk"]
+[ext_resource type="Texture2D" uid="uid://54l3fcqnt5df" path="res://assets/animated sprites/UNDERBRIDGE/UNDERBRIDGE_09.png" id="9_leh17"]
+[ext_resource type="Texture2D" uid="uid://dxv3gwqhm2fld" path="res://assets/animated sprites/UNDERBRIDGE/UNDERBRIDGE_10.png" id="10_6q2hb"]
+[ext_resource type="Texture2D" uid="uid://dxn2r0od5107u" path="res://assets/animated sprites/UNDERBRIDGE/UNDERBRIDGE_11.png" id="11_28yqd"]
+[ext_resource type="Texture2D" uid="uid://7stgj72d5i2m" path="res://assets/animated sprites/UNDERBRIDGE/UNDERBRIDGE_12.png" id="12_rune3"]
+[ext_resource type="Texture2D" uid="uid://dnu5k1fs1fs84" path="res://assets/animated sprites/UNDERBRIDGE/UNDERBRIDGE_13.png" id="13_ovkqo"]
+[ext_resource type="Texture2D" uid="uid://c8rpd8asexkls" path="res://assets/animated sprites/UNDERBRIDGE/UNDERBRIDGE_14.png" id="14_upvuf"]
+[ext_resource type="Texture2D" uid="uid://wh2k7glausxm" path="res://assets/animated sprites/UNDERBRIDGE/UNDERBRIDGE_15.png" id="15_vcjr5"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_0jl1m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_qsn4n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_hmlar")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_8mhoh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_p4rpq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_t3paq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_utqi5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_4f8vk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_leh17")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_6q2hb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_28yqd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_rune3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_ovkqo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_upvuf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_vcjr5")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

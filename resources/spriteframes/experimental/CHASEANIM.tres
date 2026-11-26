@@ -1,0 +1,70 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://doejswd54sqbi"]
+
+[ext_resource type="Texture2D" uid="uid://buy10fid0in04" path="res://assets/animated sprites/CHASEANIM/CHASEANIM_01.png" id="1_1neqj"]
+[ext_resource type="Texture2D" uid="uid://dsjabpdg8lpj4" path="res://assets/animated sprites/CHASEANIM/CHASEANIM_02.png" id="2_ehm48"]
+[ext_resource type="Texture2D" uid="uid://c6cuhaq5uom7d" path="res://assets/animated sprites/CHASEANIM/CHASEANIM_03.png" id="3_rj44w"]
+[ext_resource type="Texture2D" uid="uid://ca47jcjjldji0" path="res://assets/animated sprites/CHASEANIM/CHASEANIM_04.png" id="4_dkifs"]
+[ext_resource type="Texture2D" uid="uid://2yyu213fmqhj" path="res://assets/animated sprites/CHASEANIM/CHASEANIM_05.png" id="5_okv8q"]
+[ext_resource type="Texture2D" uid="uid://buts86njlobnx" path="res://assets/animated sprites/CHASEANIM/CHASEANIM_06.png" id="6_3av6j"]
+[ext_resource type="Texture2D" uid="uid://qowt3vjlbbo4" path="res://assets/animated sprites/CHASEANIM/CHASEANIM_07.png" id="7_eojbh"]
+[ext_resource type="Texture2D" uid="uid://dlx7sgbi57403" path="res://assets/animated sprites/CHASEANIM/CHASEANIM_08.png" id="8_ecdnk"]
+[ext_resource type="Texture2D" uid="uid://lithctyu6s4e" path="res://assets/animated sprites/CHASEANIM/CHASEANIM_09.png" id="9_ucq2v"]
+[ext_resource type="Texture2D" uid="uid://qrmfi6ufe5yr" path="res://assets/animated sprites/CHASEANIM/CHASEANIM_10.png" id="10_6n02i"]
+[ext_resource type="Texture2D" uid="uid://cinrbg3jv7uqh" path="res://assets/animated sprites/CHASEANIM/CHASEANIM_11.png" id="11_ypgre"]
+[ext_resource type="Texture2D" uid="uid://8vdx7gqbtwrg" path="res://assets/animated sprites/CHASEANIM/CHASEANIM_12.png" id="12_l3e1b"]
+[ext_resource type="Texture2D" uid="uid://bufvt5tx0plox" path="res://assets/animated sprites/CHASEANIM/CHASEANIM_13.png" id="13_gv86b"]
+[ext_resource type="Texture2D" uid="uid://csolsjgso4tlt" path="res://assets/animated sprites/CHASEANIM/CHASEANIM_14.png" id="14_818ie"]
+[ext_resource type="Texture2D" uid="uid://ct8rx84pm6ddu" path="res://assets/animated sprites/CHASEANIM/CHASEANIM_15.png" id="15_ms2nt"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_1neqj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_ehm48")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_rj44w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_dkifs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_okv8q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_3av6j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_eojbh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_ecdnk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_ucq2v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_6n02i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_ypgre")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_l3e1b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_gv86b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_818ie")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_ms2nt")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

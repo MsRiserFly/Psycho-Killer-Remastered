@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://ddeopsaxbrlm6"]
+
+[ext_resource type="Texture2D" uid="uid://3yoh3fq2abq5" path="res://assets/animated sprites/ROADAHEAD/ROADAHEAD_01.png" id="1_qtdlx"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_qtdlx")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

@@ -1,0 +1,70 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://birpg6do8kt83"]
+
+[ext_resource type="Texture2D" uid="uid://dqgcu8dn38fff" path="res://assets/animated sprites/KICKOFFANIM/KICKOFFANIM_01.png" id="1_4pknt"]
+[ext_resource type="Texture2D" uid="uid://qvjwnr1k4n85" path="res://assets/animated sprites/KICKOFFANIM/KICKOFFANIM_02.png" id="2_8s3hn"]
+[ext_resource type="Texture2D" uid="uid://b12sifarspm3v" path="res://assets/animated sprites/KICKOFFANIM/KICKOFFANIM_03.png" id="3_i3xs5"]
+[ext_resource type="Texture2D" uid="uid://bpn05t5mrqi22" path="res://assets/animated sprites/KICKOFFANIM/KICKOFFANIM_04.png" id="4_t7lyo"]
+[ext_resource type="Texture2D" uid="uid://snscxso1jn8q" path="res://assets/animated sprites/KICKOFFANIM/KICKOFFANIM_05.png" id="5_31lkb"]
+[ext_resource type="Texture2D" uid="uid://ditft22y0f5iy" path="res://assets/animated sprites/KICKOFFANIM/KICKOFFANIM_06.png" id="6_5elob"]
+[ext_resource type="Texture2D" uid="uid://5ixrq0fcwaj4" path="res://assets/animated sprites/KICKOFFANIM/KICKOFFANIM_07.png" id="7_gcgg0"]
+[ext_resource type="Texture2D" uid="uid://bodutqq1kxg6e" path="res://assets/animated sprites/KICKOFFANIM/KICKOFFANIM_08.png" id="8_p41o1"]
+[ext_resource type="Texture2D" uid="uid://cf57ck2fmotx" path="res://assets/animated sprites/KICKOFFANIM/KICKOFFANIM_09.png" id="9_tn0re"]
+[ext_resource type="Texture2D" uid="uid://cn0dfeyssbkuw" path="res://assets/animated sprites/KICKOFFANIM/KICKOFFANIM_10.png" id="10_877pb"]
+[ext_resource type="Texture2D" uid="uid://bropcvl5uhq0r" path="res://assets/animated sprites/KICKOFFANIM/KICKOFFANIM_11.png" id="11_i0pan"]
+[ext_resource type="Texture2D" uid="uid://c3eljhf5rco7m" path="res://assets/animated sprites/KICKOFFANIM/KICKOFFANIM_12.png" id="12_ujway"]
+[ext_resource type="Texture2D" uid="uid://cjeyyah4uf6od" path="res://assets/animated sprites/KICKOFFANIM/KICKOFFANIM_13.png" id="13_14ynu"]
+[ext_resource type="Texture2D" uid="uid://dhlsg5bk15886" path="res://assets/animated sprites/KICKOFFANIM/KICKOFFANIM_14.png" id="14_fbnw2"]
+[ext_resource type="Texture2D" uid="uid://c0mej1bqrw7lj" path="res://assets/animated sprites/KICKOFFANIM/KICKOFFANIM_15.png" id="15_hxcwc"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_4pknt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_8s3hn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_i3xs5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_t7lyo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_31lkb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_5elob")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_gcgg0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_p41o1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_tn0re")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_877pb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_i0pan")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_ujway")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_14ynu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_fbnw2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_hxcwc")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

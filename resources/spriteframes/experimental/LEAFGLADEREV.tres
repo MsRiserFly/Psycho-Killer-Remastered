@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cjrt60s1hj7d"]
+
+[ext_resource type="Texture2D" uid="uid://b3h2175k0qetn" path="res://assets/animated sprites/LEAFGLADEREV/LEAFGLADEREV_01.png" id="1_xxn73"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_xxn73")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

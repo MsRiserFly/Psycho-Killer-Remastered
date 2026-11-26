@@ -1,0 +1,70 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cw6vweakgehov"]
+
+[ext_resource type="Texture2D" uid="uid://bgy873ykp7elo" path="res://assets/animated sprites/CREDAN03/CREDAN03_01.png" id="1_dfyj2"]
+[ext_resource type="Texture2D" uid="uid://c2b7yisu1v5ff" path="res://assets/animated sprites/CREDAN03/CREDAN03_02.png" id="2_o0qbh"]
+[ext_resource type="Texture2D" uid="uid://dw4xcifkmbio5" path="res://assets/animated sprites/CREDAN03/CREDAN03_03.png" id="3_2njcb"]
+[ext_resource type="Texture2D" uid="uid://d1xjjpqfy1rqd" path="res://assets/animated sprites/CREDAN03/CREDAN03_04.png" id="4_vqumw"]
+[ext_resource type="Texture2D" uid="uid://bncp02ejhyq1g" path="res://assets/animated sprites/CREDAN03/CREDAN03_05.png" id="5_y15te"]
+[ext_resource type="Texture2D" uid="uid://du4kv5m1nwrs6" path="res://assets/animated sprites/CREDAN03/CREDAN03_06.png" id="6_tk180"]
+[ext_resource type="Texture2D" uid="uid://dghhkhei1q1pb" path="res://assets/animated sprites/CREDAN03/CREDAN03_07.png" id="7_7e4wu"]
+[ext_resource type="Texture2D" uid="uid://5wivqmxha7rg" path="res://assets/animated sprites/CREDAN03/CREDAN03_08.png" id="8_2tjug"]
+[ext_resource type="Texture2D" uid="uid://dpvu67xwluyu7" path="res://assets/animated sprites/CREDAN03/CREDAN03_09.png" id="9_uyhwg"]
+[ext_resource type="Texture2D" uid="uid://dyx8xdhavxdfw" path="res://assets/animated sprites/CREDAN03/CREDAN03_10.png" id="10_3c6uh"]
+[ext_resource type="Texture2D" uid="uid://b2r3pq5nuegmd" path="res://assets/animated sprites/CREDAN03/CREDAN03_11.png" id="11_0hidy"]
+[ext_resource type="Texture2D" uid="uid://b2co1sep84ie6" path="res://assets/animated sprites/CREDAN03/CREDAN03_12.png" id="12_h8hl0"]
+[ext_resource type="Texture2D" uid="uid://xmkwim0cjwm3" path="res://assets/animated sprites/CREDAN03/CREDAN03_13.png" id="13_3gucs"]
+[ext_resource type="Texture2D" uid="uid://dlbxjx4cb7j8g" path="res://assets/animated sprites/CREDAN03/CREDAN03_14.png" id="14_gnw40"]
+[ext_resource type="Texture2D" uid="uid://dd4d7ue3y6v53" path="res://assets/animated sprites/CREDAN03/CREDAN03_15.png" id="15_fdn56"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_dfyj2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_o0qbh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_2njcb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_vqumw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_y15te")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_tk180")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_7e4wu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_2tjug")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_uyhwg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_3c6uh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_0hidy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_h8hl0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_3gucs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_gnw40")
+}, {
+"duration": 12.0,
+"texture": ExtResource("15_fdn56")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

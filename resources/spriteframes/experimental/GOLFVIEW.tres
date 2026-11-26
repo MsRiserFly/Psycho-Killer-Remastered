@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bpfrqevj8lu14"]
+
+[ext_resource type="Texture2D" uid="uid://ro260olhgl0a" path="res://assets/animated sprites/GOLFVIEW/GOLFVIEW_01.png" id="1_mvgbj"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_mvgbj")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

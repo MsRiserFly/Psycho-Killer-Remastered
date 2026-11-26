@@ -1,0 +1,170 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cnnhrdwe6o6hf"]
+
+[ext_resource type="Texture2D" uid="uid://dst7ceno3mt2c" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_01.png" id="1_s15pv"]
+[ext_resource type="Texture2D" uid="uid://b5wn3uackfg78" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_02.png" id="2_n6mme"]
+[ext_resource type="Texture2D" uid="uid://botsq4c8kfubg" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_03.png" id="3_imakb"]
+[ext_resource type="Texture2D" uid="uid://dn0emtswixjis" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_04.png" id="4_m43yh"]
+[ext_resource type="Texture2D" uid="uid://b2n17av2eto6o" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_05.png" id="5_n0gc7"]
+[ext_resource type="Texture2D" uid="uid://cta0s3jo37xw1" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_06.png" id="6_vnimx"]
+[ext_resource type="Texture2D" uid="uid://4gcxeefbc838" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_07.png" id="7_g8y7i"]
+[ext_resource type="Texture2D" uid="uid://d0i3ebhacxa8e" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_08.png" id="8_7vrbp"]
+[ext_resource type="Texture2D" uid="uid://d0witvvsmmxjn" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_09.png" id="9_f01od"]
+[ext_resource type="Texture2D" uid="uid://u81vu05sabgd" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_10.png" id="10_r6nde"]
+[ext_resource type="Texture2D" uid="uid://c5h4l828l8gec" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_11.png" id="11_3e826"]
+[ext_resource type="Texture2D" uid="uid://dg68bcpx5bvyo" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_12.png" id="12_4ogba"]
+[ext_resource type="Texture2D" uid="uid://vjjhct3a368t" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_13.png" id="13_esr45"]
+[ext_resource type="Texture2D" uid="uid://gwd6vppk4c3x" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_14.png" id="14_gst8y"]
+[ext_resource type="Texture2D" uid="uid://c7vx21yxc5new" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_15.png" id="15_ttib8"]
+[ext_resource type="Texture2D" uid="uid://bv4hldhdoide4" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_16.png" id="16_xdy2d"]
+[ext_resource type="Texture2D" uid="uid://c77mndjvgpvqh" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_17.png" id="17_0whxt"]
+[ext_resource type="Texture2D" uid="uid://c0fqwvalbwrj2" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_18.png" id="18_rgdey"]
+[ext_resource type="Texture2D" uid="uid://njqoxpb1emgm" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_19.png" id="19_puihr"]
+[ext_resource type="Texture2D" uid="uid://b86j1xh6pra5" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_20.png" id="20_yhg4e"]
+[ext_resource type="Texture2D" uid="uid://bk1omjt2ufkbj" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_21.png" id="21_4vlgw"]
+[ext_resource type="Texture2D" uid="uid://fsc2yqei3ad4" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_22.png" id="22_k7vah"]
+[ext_resource type="Texture2D" uid="uid://ce2ic53ht41ow" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_23.png" id="23_mufsj"]
+[ext_resource type="Texture2D" uid="uid://dsx82m2wlo1ti" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_24.png" id="24_b3gbr"]
+[ext_resource type="Texture2D" uid="uid://vvc5lf60s500" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_25.png" id="25_yo2f7"]
+[ext_resource type="Texture2D" uid="uid://b1b27pjuqiydk" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_26.png" id="26_m4lno"]
+[ext_resource type="Texture2D" uid="uid://dpgbmqt4otlvd" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_27.png" id="27_hm6ys"]
+[ext_resource type="Texture2D" uid="uid://2rrxnkmr5uar" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_28.png" id="28_3ocxg"]
+[ext_resource type="Texture2D" uid="uid://cd5k7a41v6aik" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_29.png" id="29_ym5qk"]
+[ext_resource type="Texture2D" uid="uid://5ihv6rq6kkac" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_30.png" id="30_yymjp"]
+[ext_resource type="Texture2D" uid="uid://cfwjet1wudy7k" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_31.png" id="31_qlihw"]
+[ext_resource type="Texture2D" uid="uid://bynp12ghiueia" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_32.png" id="32_bt47b"]
+[ext_resource type="Texture2D" uid="uid://bec01p173fjwg" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_33.png" id="33_kbutj"]
+[ext_resource type="Texture2D" uid="uid://dnity1xjry43n" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_34.png" id="34_ptc7w"]
+[ext_resource type="Texture2D" uid="uid://cgvudkmp3xptl" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_35.png" id="35_pkft6"]
+[ext_resource type="Texture2D" uid="uid://c06nmjusqqsp1" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_36.png" id="36_j44ch"]
+[ext_resource type="Texture2D" uid="uid://0gs5oub776m4" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_37.png" id="37_3gj43"]
+[ext_resource type="Texture2D" uid="uid://cwfp5es1kfgrn" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_38.png" id="38_7ifoe"]
+[ext_resource type="Texture2D" uid="uid://b1xu3ebnl7fie" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_39.png" id="39_1u4c6"]
+[ext_resource type="Texture2D" uid="uid://desacg6ne1lqx" path="res://assets/animated sprites/HOURGLIDE/HOURGLIDE_40.png" id="40_clsed"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_s15pv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_n6mme")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_imakb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_m43yh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_n0gc7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_vnimx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_g8y7i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_7vrbp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_f01od")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_r6nde")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_3e826")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_4ogba")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_esr45")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_gst8y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_ttib8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_xdy2d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_0whxt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_rgdey")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_puihr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_yhg4e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_4vlgw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_k7vah")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_mufsj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_b3gbr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_yo2f7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_m4lno")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_hm6ys")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_3ocxg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_ym5qk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_yymjp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_qlihw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_bt47b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_kbutj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_ptc7w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_pkft6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_j44ch")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_3gj43")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_7ifoe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_1u4c6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_clsed")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

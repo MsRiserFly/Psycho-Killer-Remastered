@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://crlrl3gtp8fdp"]
+
+[ext_resource type="Texture2D" uid="uid://bl3485ppqrwsp" path="res://assets/animated sprites/MGDOORIN/MGDOORIN_01.png" id="1_n5ts2"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_n5ts2")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

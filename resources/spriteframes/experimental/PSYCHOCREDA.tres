@@ -1,0 +1,62 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bqokfjtuui5sm"]
+
+[ext_resource type="Texture2D" uid="uid://bm52vtf41t5c6" path="res://assets/animated sprites/PSYCHOCREDA/PSYCHOCREDA_01.png" id="1_2l5h1"]
+[ext_resource type="Texture2D" uid="uid://dh7tbf63l1t1f" path="res://assets/animated sprites/PSYCHOCREDA/PSYCHOCREDA_02.png" id="2_2027t"]
+[ext_resource type="Texture2D" uid="uid://cdwrcu73apj3r" path="res://assets/animated sprites/PSYCHOCREDA/PSYCHOCREDA_03.png" id="3_ikv42"]
+[ext_resource type="Texture2D" uid="uid://becvbnuiadjxu" path="res://assets/animated sprites/PSYCHOCREDA/PSYCHOCREDA_04.png" id="4_61tj4"]
+[ext_resource type="Texture2D" uid="uid://cdemm3p61xfcu" path="res://assets/animated sprites/PSYCHOCREDA/PSYCHOCREDA_05.png" id="5_rf0yn"]
+[ext_resource type="Texture2D" uid="uid://rq4gys0iaam4" path="res://assets/animated sprites/PSYCHOCREDA/PSYCHOCREDA_06.png" id="6_ifi57"]
+[ext_resource type="Texture2D" uid="uid://c81fbi7ak6517" path="res://assets/animated sprites/PSYCHOCREDA/PSYCHOCREDA_07.png" id="7_kgwye"]
+[ext_resource type="Texture2D" uid="uid://luv567t6mlun" path="res://assets/animated sprites/PSYCHOCREDA/PSYCHOCREDA_08.png" id="8_67bad"]
+[ext_resource type="Texture2D" uid="uid://ckfmxxnliwsu5" path="res://assets/animated sprites/PSYCHOCREDA/PSYCHOCREDA_09.png" id="9_tv4ja"]
+[ext_resource type="Texture2D" uid="uid://c3hvqkgkt1t70" path="res://assets/animated sprites/PSYCHOCREDA/PSYCHOCREDA_10.png" id="10_rto7l"]
+[ext_resource type="Texture2D" uid="uid://cmdrhxwjja00q" path="res://assets/animated sprites/PSYCHOCREDA/PSYCHOCREDA_11.png" id="11_g7poi"]
+[ext_resource type="Texture2D" uid="uid://b7e3kxoerwdbc" path="res://assets/animated sprites/PSYCHOCREDA/PSYCHOCREDA_12.png" id="12_wjbq4"]
+[ext_resource type="Texture2D" uid="uid://dv1oc1qeit5gx" path="res://assets/animated sprites/PSYCHOCREDA/PSYCHOCREDA_13.png" id="13_rlt38"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_2l5h1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_2027t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_ikv42")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_61tj4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_rf0yn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_ifi57")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_kgwye")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_67bad")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_tv4ja")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_rto7l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_g7poi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_wjbq4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_rlt38")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

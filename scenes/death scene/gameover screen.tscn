@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://c3cgsi78q64lh"]
+
+[ext_resource type="Script" uid="uid://c5nni5thhfeew" path="res://scripts/custom classes/animated cutscene sprite2d/animated_sprite_2d_single.gd" id="2_reodq"]
+[ext_resource type="SpriteFrames" uid="uid://ct37vy2rxdjjb" path="res://resources/spriteframes/experimental/GRAVEYARDANIM.tres" id="2_y8ujp"]
+[ext_resource type="AnimationLibrary" uid="uid://l3dv55cftjqp" path="res://resources/animationplayer/[Globals].res" id="3_ldr8m"]
+[ext_resource type="PackedScene" uid="uid://s06gedxnavu3" path="res://scenes/transition scene/amiga transition canvas layer.tscn" id="4_reodq"]
+[ext_resource type="Script" uid="uid://b30nr52lxsfu5" path="res://scripts/custom classes/animation player/animation_player_interactive.gd" id="5_6r53b"]
+
+[node name="GameoverScreen" type="AnimatedSprite2D" unique_id=466954689]
+sprite_frames = ExtResource("2_y8ujp")
+script = ExtResource("2_reodq")
+metadata/_custom_type_script = "uid://c5nni5thhfeew"
+
+[node name="CanvasLayer" parent="." unique_id=261963564 instance=ExtResource("4_reodq")]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=427800778]
+libraries/ = ExtResource("3_ldr8m")
+script = ExtResource("5_6r53b")
+next_scene_path_animationplayer = "res://scenes/main menu/main menu.tscn"
+metadata/_custom_type_script = "uid://b30nr52lxsfu5"

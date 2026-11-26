@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://egk7cnbgaypk"]
+
+[ext_resource type="Texture2D" uid="uid://cxin68eykmb44" path="res://assets/animated sprites/CLOSEMGFRONT/CLOSEMGFRONT_01.png" id="1_m0lvx"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_m0lvx")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

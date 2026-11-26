@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://nqbe3vxapcv0"]
+
+[ext_resource type="Texture2D" uid="uid://dkp7il3phh2qk" path="res://assets/animated sprites/CRLPIC3/CRLPIC3_01.png" id="1_rij2w"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_rij2w")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

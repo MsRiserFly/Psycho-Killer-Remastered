@@ -1,0 +1,66 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://b2g1kw2csm352"]
+
+[ext_resource type="Texture2D" uid="uid://dtdo0oyvorg62" path="res://assets/animated sprites/LOOKUP2CHAZ/LOOKUP2CHAZ_01.png" id="1_5r6aa"]
+[ext_resource type="Texture2D" uid="uid://dkut7fvimleyq" path="res://assets/animated sprites/LOOKUP2CHAZ/LOOKUP2CHAZ_02.png" id="2_1nxe5"]
+[ext_resource type="Texture2D" uid="uid://b1b2hbsomcg1u" path="res://assets/animated sprites/LOOKUP2CHAZ/LOOKUP2CHAZ_03.png" id="3_3ahoh"]
+[ext_resource type="Texture2D" uid="uid://dglx0f33c1b6d" path="res://assets/animated sprites/LOOKUP2CHAZ/LOOKUP2CHAZ_04.png" id="4_k1rx7"]
+[ext_resource type="Texture2D" uid="uid://7kc2flypti6q" path="res://assets/animated sprites/LOOKUP2CHAZ/LOOKUP2CHAZ_05.png" id="5_pf3h2"]
+[ext_resource type="Texture2D" uid="uid://b72141by7caes" path="res://assets/animated sprites/LOOKUP2CHAZ/LOOKUP2CHAZ_06.png" id="6_k3b02"]
+[ext_resource type="Texture2D" uid="uid://cmt4hlvwedhii" path="res://assets/animated sprites/LOOKUP2CHAZ/LOOKUP2CHAZ_07.png" id="7_lnngi"]
+[ext_resource type="Texture2D" uid="uid://bjg0v4gewykn5" path="res://assets/animated sprites/LOOKUP2CHAZ/LOOKUP2CHAZ_08.png" id="8_a8egf"]
+[ext_resource type="Texture2D" uid="uid://dbwbllrys3ctn" path="res://assets/animated sprites/LOOKUP2CHAZ/LOOKUP2CHAZ_09.png" id="9_mv1t8"]
+[ext_resource type="Texture2D" uid="uid://bujpvk5n20gu1" path="res://assets/animated sprites/LOOKUP2CHAZ/LOOKUP2CHAZ_10.png" id="10_wfto5"]
+[ext_resource type="Texture2D" uid="uid://dxh4tm8mfrf14" path="res://assets/animated sprites/LOOKUP2CHAZ/LOOKUP2CHAZ_11.png" id="11_tlyx5"]
+[ext_resource type="Texture2D" uid="uid://bldps3k0pdo6g" path="res://assets/animated sprites/LOOKUP2CHAZ/LOOKUP2CHAZ_12.png" id="12_a08at"]
+[ext_resource type="Texture2D" uid="uid://cgmam47ayao26" path="res://assets/animated sprites/LOOKUP2CHAZ/LOOKUP2CHAZ_13.png" id="13_5kf58"]
+[ext_resource type="Texture2D" uid="uid://dtdyhietlpo2r" path="res://assets/animated sprites/LOOKUP2CHAZ/LOOKUP2CHAZ_14.png" id="14_8xicx"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_5r6aa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_1nxe5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_3ahoh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_k1rx7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_pf3h2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_k3b02")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_lnngi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_a8egf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_mv1t8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_wfto5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_tlyx5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_a08at")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_5kf58")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_8xicx")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

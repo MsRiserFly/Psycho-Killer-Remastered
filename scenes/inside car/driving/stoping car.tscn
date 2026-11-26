@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://djtbw2yn7y5jd"]
+
+[ext_resource type="SpriteFrames" uid="uid://bv8oliqghmf08" path="res://resources/spriteframes/experimental/PEDALS.tres" id="1_4ch6u"]
+[ext_resource type="Script" uid="uid://c5nni5thhfeew" path="res://scripts/custom classes/animated cutscene sprite2d/animated_sprite_2d_single.gd" id="2_4ch6u"]
+[ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://scripts/custom classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="2_axuwj"]
+[ext_resource type="Script" uid="uid://b30nr52lxsfu5" path="res://scripts/custom classes/animation player/animation_player_interactive.gd" id="4_qcea8"]
+
+[sub_resource type="Animation" id="Animation_qcea8"]
+resource_name = "new_animation"
+length = 4.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_xr615"]
+_data = {
+&"new_animation": SubResource("Animation_qcea8")
+}
+
+[node name="Driving" type="AnimatedSprite2D" unique_id=1335041831]
+sprite_frames = ExtResource("1_4ch6u")
+script = ExtResource("2_4ch6u")
+metadata/_custom_type_script = "uid://c5nni5thhfeew"
+
+[node name="InteractiveChoiceArea2D" type="Area2D" parent="." unique_id=861819489]
+script = ExtResource("2_axuwj")
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="InteractiveChoiceArea2D" unique_id=1722538946]
+polygon = PackedVector2Array(92, -182, 55, -95, 131, 20, 219, -44, 189, -155)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1071769902]
+libraries/ = SubResource("AnimationLibrary_xr615")
+script = ExtResource("4_qcea8")
+next_scene_path_animationplayer = "res://scenes/inside car/driving/car explosion.tscn"
+metadata/_custom_type_script = "uid://b30nr52lxsfu5"

@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://b05k16vqy4x1p"]
+
+[ext_resource type="Texture2D" uid="uid://cba26nugu76a4" path="res://assets/animated sprites/MGIGLITE/MGIGLITE_01.png" id="1_g3f06"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_g3f06")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

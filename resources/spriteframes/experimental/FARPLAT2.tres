@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cw8xulglsbqk4"]
+
+[ext_resource type="Texture2D" uid="uid://bd33cihes7na4" path="res://assets/animated sprites/FARPLAT2/FARPLAT2_01.png" id="1_4o0ib"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_4o0ib")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

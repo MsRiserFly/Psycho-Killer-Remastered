@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://ckvgtyxange6v"]
+
+[ext_resource type="Texture2D" uid="uid://bky6jgscstcqd" path="res://assets/animated sprites/UNDGROWTH/UNDGROWTH_01.png" id="1_27spy"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_27spy")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bat5hw2yd06vs"]
+
+[ext_resource type="Texture2D" uid="uid://dphjabw6520hu" path="res://assets/animated sprites/NRPLAT1/NRPLAT1_01.png" id="1_2k8x1"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_2k8x1")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

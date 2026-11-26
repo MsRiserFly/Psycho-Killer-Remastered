@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bnnxck23q7ra2"]
+
+[ext_resource type="Texture2D" uid="uid://cr2uyl3bc4y1k" path="res://assets/animated sprites/TREETOP/TREETOP_01.png" id="1_1l60w"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 5.0,
+"texture": ExtResource("1_1l60w")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 1.0
+}]

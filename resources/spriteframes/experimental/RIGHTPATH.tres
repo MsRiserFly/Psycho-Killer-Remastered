@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bxg8hpd6we1de"]
+
+[ext_resource type="Texture2D" uid="uid://ijmegbvtlw1s" path="res://assets/animated sprites/RIGHTPATH/RIGHTPATH_01.png" id="1_vfbmn"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_vfbmn")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

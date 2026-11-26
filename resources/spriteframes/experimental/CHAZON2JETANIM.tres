@@ -1,0 +1,70 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://c0x20emv2agpg"]
+
+[ext_resource type="Texture2D" uid="uid://cyq4l3iq3r8hp" path="res://assets/animated sprites/CHAZON2JETANIM/CHAZON2JETANIM_01.png" id="1_4i8cw"]
+[ext_resource type="Texture2D" uid="uid://dxhfol3heyohn" path="res://assets/animated sprites/CHAZON2JETANIM/CHAZON2JETANIM_02.png" id="2_orq64"]
+[ext_resource type="Texture2D" uid="uid://do0ucw86owug8" path="res://assets/animated sprites/CHAZON2JETANIM/CHAZON2JETANIM_03.png" id="3_8bh0g"]
+[ext_resource type="Texture2D" uid="uid://rr3oxn7yi2ed" path="res://assets/animated sprites/CHAZON2JETANIM/CHAZON2JETANIM_04.png" id="4_ih4dm"]
+[ext_resource type="Texture2D" uid="uid://ck26weqeewlhj" path="res://assets/animated sprites/CHAZON2JETANIM/CHAZON2JETANIM_05.png" id="5_kom71"]
+[ext_resource type="Texture2D" uid="uid://c4fvs31nc17fc" path="res://assets/animated sprites/CHAZON2JETANIM/CHAZON2JETANIM_06.png" id="6_7waur"]
+[ext_resource type="Texture2D" uid="uid://cwwitpfvuwxc8" path="res://assets/animated sprites/CHAZON2JETANIM/CHAZON2JETANIM_07.png" id="7_pupv5"]
+[ext_resource type="Texture2D" uid="uid://p1c1dqjpg3dg" path="res://assets/animated sprites/CHAZON2JETANIM/CHAZON2JETANIM_08.png" id="8_o1gn0"]
+[ext_resource type="Texture2D" uid="uid://bvnjucjgjphm2" path="res://assets/animated sprites/CHAZON2JETANIM/CHAZON2JETANIM_09.png" id="9_5764q"]
+[ext_resource type="Texture2D" uid="uid://cl8ahmfe2xcr6" path="res://assets/animated sprites/CHAZON2JETANIM/CHAZON2JETANIM_10.png" id="10_enwio"]
+[ext_resource type="Texture2D" uid="uid://c3mba5leyuriy" path="res://assets/animated sprites/CHAZON2JETANIM/CHAZON2JETANIM_11.png" id="11_fwdq6"]
+[ext_resource type="Texture2D" uid="uid://b5t5jvv3mcsbp" path="res://assets/animated sprites/CHAZON2JETANIM/CHAZON2JETANIM_12.png" id="12_dhruq"]
+[ext_resource type="Texture2D" uid="uid://iilwrjfxvnl4" path="res://assets/animated sprites/CHAZON2JETANIM/CHAZON2JETANIM_13.png" id="13_kosuk"]
+[ext_resource type="Texture2D" uid="uid://bd1aiilxxscnm" path="res://assets/animated sprites/CHAZON2JETANIM/CHAZON2JETANIM_14.png" id="14_f6b2u"]
+[ext_resource type="Texture2D" uid="uid://bdflkynx27mdc" path="res://assets/animated sprites/CHAZON2JETANIM/CHAZON2JETANIM_15.png" id="15_s7wld"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_4i8cw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_orq64")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_8bh0g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ih4dm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_kom71")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_7waur")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_pupv5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_o1gn0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_5764q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_enwio")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_fwdq6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_dhruq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_kosuk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_f6b2u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_s7wld")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

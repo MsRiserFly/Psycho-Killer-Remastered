@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://diaixsrc5dlw2"]
+
+[ext_resource type="Texture2D" uid="uid://dagvoajilil13" path="res://assets/animated sprites/LOGO/LOGO_01.png" id="1_2d5m1"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_2d5m1")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

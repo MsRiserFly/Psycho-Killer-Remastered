@@ -1,0 +1,70 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bva8fdgi0tdph"]
+
+[ext_resource type="Texture2D" uid="uid://r3mvm55aa0va" path="res://assets/animated sprites/CHAZJETTYLUNGEANIM/CHAZJETTYLUNGEANIM_01.png" id="1_rbqh6"]
+[ext_resource type="Texture2D" uid="uid://3q2jjg00n4c7" path="res://assets/animated sprites/CHAZJETTYLUNGEANIM/CHAZJETTYLUNGEANIM_02.png" id="2_r54gd"]
+[ext_resource type="Texture2D" uid="uid://ce8ak3ui5a1ps" path="res://assets/animated sprites/CHAZJETTYLUNGEANIM/CHAZJETTYLUNGEANIM_03.png" id="3_cj8f8"]
+[ext_resource type="Texture2D" uid="uid://bwex67cpnj0v8" path="res://assets/animated sprites/CHAZJETTYLUNGEANIM/CHAZJETTYLUNGEANIM_04.png" id="4_c2rak"]
+[ext_resource type="Texture2D" uid="uid://chqiyhh32207h" path="res://assets/animated sprites/CHAZJETTYLUNGEANIM/CHAZJETTYLUNGEANIM_05.png" id="5_ghomw"]
+[ext_resource type="Texture2D" uid="uid://bas1ymmbpaopm" path="res://assets/animated sprites/CHAZJETTYLUNGEANIM/CHAZJETTYLUNGEANIM_06.png" id="6_vd1vk"]
+[ext_resource type="Texture2D" uid="uid://dosoecnx4lnhh" path="res://assets/animated sprites/CHAZJETTYLUNGEANIM/CHAZJETTYLUNGEANIM_07.png" id="7_vqk3g"]
+[ext_resource type="Texture2D" uid="uid://b3gre8i0k3aay" path="res://assets/animated sprites/CHAZJETTYLUNGEANIM/CHAZJETTYLUNGEANIM_08.png" id="8_562n2"]
+[ext_resource type="Texture2D" uid="uid://cdf3lgyu4suau" path="res://assets/animated sprites/CHAZJETTYLUNGEANIM/CHAZJETTYLUNGEANIM_09.png" id="9_aasoa"]
+[ext_resource type="Texture2D" uid="uid://ctiqwcn36txvj" path="res://assets/animated sprites/CHAZJETTYLUNGEANIM/CHAZJETTYLUNGEANIM_10.png" id="10_nidak"]
+[ext_resource type="Texture2D" uid="uid://dpa4tfler4jqc" path="res://assets/animated sprites/CHAZJETTYLUNGEANIM/CHAZJETTYLUNGEANIM_11.png" id="11_qyhcp"]
+[ext_resource type="Texture2D" uid="uid://hjs2v0bdf683" path="res://assets/animated sprites/CHAZJETTYLUNGEANIM/CHAZJETTYLUNGEANIM_12.png" id="12_2ifsr"]
+[ext_resource type="Texture2D" uid="uid://bpgv1icn7p4ak" path="res://assets/animated sprites/CHAZJETTYLUNGEANIM/CHAZJETTYLUNGEANIM_13.png" id="13_01rth"]
+[ext_resource type="Texture2D" uid="uid://by7k4wag36kpg" path="res://assets/animated sprites/CHAZJETTYLUNGEANIM/CHAZJETTYLUNGEANIM_14.png" id="14_1fkcj"]
+[ext_resource type="Texture2D" uid="uid://cuca4tdox7wq8" path="res://assets/animated sprites/CHAZJETTYLUNGEANIM/CHAZJETTYLUNGEANIM_15.png" id="15_l5qk4"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_rbqh6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_r54gd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_cj8f8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_c2rak")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_ghomw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_vd1vk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_vqk3g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_562n2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_aasoa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_nidak")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_qyhcp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_2ifsr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_01rth")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_1fkcj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_l5qk4")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

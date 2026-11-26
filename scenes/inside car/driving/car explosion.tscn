@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://ba6sxl70t6sho"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://scripts/custom classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_qcqwv"]
+[ext_resource type="SpriteFrames" uid="uid://c2etbxhps2jgr" path="res://resources/spriteframes/experimental/CARCRASH.tres" id="2_odadn"]
+
+[node name="CarExplosion" type="AnimatedSprite2D" unique_id=1737217816]
+script = ExtResource("1_qcqwv")
+next_scene_path = "res://scenes/death scene/gameover screen.tscn"
+sprite_array = Array[SpriteFrames]([ExtResource("2_odadn")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"

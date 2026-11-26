@@ -1,0 +1,54 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cnpndrnbj8v2m"]
+
+[ext_resource type="Texture2D" uid="uid://cm67hbg54eier" path="res://assets/animated sprites/SPIN2CHAZANIM/SPIN2CHAZANIM_01.png" id="1_6xjxm"]
+[ext_resource type="Texture2D" uid="uid://1bvi28rumovv" path="res://assets/animated sprites/SPIN2CHAZANIM/SPIN2CHAZANIM_02.png" id="2_67exx"]
+[ext_resource type="Texture2D" uid="uid://k0710x1u4xb5" path="res://assets/animated sprites/SPIN2CHAZANIM/SPIN2CHAZANIM_03.png" id="3_dxjjp"]
+[ext_resource type="Texture2D" uid="uid://b4hr1qnj55b0t" path="res://assets/animated sprites/SPIN2CHAZANIM/SPIN2CHAZANIM_04.png" id="4_rqlvq"]
+[ext_resource type="Texture2D" uid="uid://d0x307y3gfyrq" path="res://assets/animated sprites/SPIN2CHAZANIM/SPIN2CHAZANIM_05.png" id="5_u32r2"]
+[ext_resource type="Texture2D" uid="uid://q18ojt86ouxu" path="res://assets/animated sprites/SPIN2CHAZANIM/SPIN2CHAZANIM_06.png" id="6_aj5vs"]
+[ext_resource type="Texture2D" uid="uid://dgvhsn2p2xima" path="res://assets/animated sprites/SPIN2CHAZANIM/SPIN2CHAZANIM_07.png" id="7_qn5nh"]
+[ext_resource type="Texture2D" uid="uid://864i4cu2va0f" path="res://assets/animated sprites/SPIN2CHAZANIM/SPIN2CHAZANIM_08.png" id="8_htbgt"]
+[ext_resource type="Texture2D" uid="uid://tbpgvmj6nre5" path="res://assets/animated sprites/SPIN2CHAZANIM/SPIN2CHAZANIM_09.png" id="9_wol03"]
+[ext_resource type="Texture2D" uid="uid://bawdfdhwexyay" path="res://assets/animated sprites/SPIN2CHAZANIM/SPIN2CHAZANIM_10.png" id="10_3mmk3"]
+[ext_resource type="Texture2D" uid="uid://civix6ilv5be5" path="res://assets/animated sprites/SPIN2CHAZANIM/SPIN2CHAZANIM_11.png" id="11_khd57"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_6xjxm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_67exx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_dxjjp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_rqlvq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_u32r2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_aj5vs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_qn5nh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_htbgt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_wol03")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_3mmk3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_khd57")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

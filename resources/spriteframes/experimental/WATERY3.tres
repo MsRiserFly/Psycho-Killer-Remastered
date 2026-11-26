@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://p4mfhe6fb8ag"]
+
+[ext_resource type="Texture2D" uid="uid://cscdvfs1tweik" path="res://assets/animated sprites/WATERY3/WATERY3_01.png" id="1_efqoq"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_efqoq")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

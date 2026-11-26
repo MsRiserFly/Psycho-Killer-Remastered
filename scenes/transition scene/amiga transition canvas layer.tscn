@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://s06gedxnavu3"]
+
+[ext_resource type="Shader" uid="uid://5nabjrn0wjsx" path="res://scripts/shader/fade to black amiga.gdshader" id="1_hber1"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_1jjma"]
+shader = ExtResource("1_hber1")
+shader_parameter/fade_progress = 1.0
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=261963564]
+layer = 10
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1867423122]
+material = SubResource("ShaderMaterial_1jjma")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2

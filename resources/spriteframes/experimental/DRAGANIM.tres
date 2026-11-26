@@ -1,0 +1,70 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://mo0ced4hoj0x"]
+
+[ext_resource type="Texture2D" uid="uid://dk3tpyfpi5x75" path="res://assets/animated sprites/DRAGANIM/DRAGANIM_01.png" id="1_tg0tk"]
+[ext_resource type="Texture2D" uid="uid://c07c2mejout5v" path="res://assets/animated sprites/DRAGANIM/DRAGANIM_02.png" id="2_xf8vw"]
+[ext_resource type="Texture2D" uid="uid://cu6h51s2o8plc" path="res://assets/animated sprites/DRAGANIM/DRAGANIM_03.png" id="3_g4byk"]
+[ext_resource type="Texture2D" uid="uid://m5nbra5fgnp" path="res://assets/animated sprites/DRAGANIM/DRAGANIM_04.png" id="4_t54wc"]
+[ext_resource type="Texture2D" uid="uid://bwljnylmmmv0a" path="res://assets/animated sprites/DRAGANIM/DRAGANIM_05.png" id="5_hotxd"]
+[ext_resource type="Texture2D" uid="uid://b5ftvokdd0xhs" path="res://assets/animated sprites/DRAGANIM/DRAGANIM_06.png" id="6_8uy1d"]
+[ext_resource type="Texture2D" uid="uid://dodrpxa3qtrx8" path="res://assets/animated sprites/DRAGANIM/DRAGANIM_07.png" id="7_8fdl8"]
+[ext_resource type="Texture2D" uid="uid://de4im4x6k2dxv" path="res://assets/animated sprites/DRAGANIM/DRAGANIM_08.png" id="8_gqtoo"]
+[ext_resource type="Texture2D" uid="uid://dern1kedyonyn" path="res://assets/animated sprites/DRAGANIM/DRAGANIM_09.png" id="9_bm5sg"]
+[ext_resource type="Texture2D" uid="uid://240eyk220fm8" path="res://assets/animated sprites/DRAGANIM/DRAGANIM_10.png" id="10_xduvn"]
+[ext_resource type="Texture2D" uid="uid://cdk3xm0reau7b" path="res://assets/animated sprites/DRAGANIM/DRAGANIM_11.png" id="11_ggi7k"]
+[ext_resource type="Texture2D" uid="uid://xrgvlhc6k0gk" path="res://assets/animated sprites/DRAGANIM/DRAGANIM_12.png" id="12_xdv3o"]
+[ext_resource type="Texture2D" uid="uid://cfwnwkvnanekp" path="res://assets/animated sprites/DRAGANIM/DRAGANIM_13.png" id="13_ppbxf"]
+[ext_resource type="Texture2D" uid="uid://dq64kryodldo6" path="res://assets/animated sprites/DRAGANIM/DRAGANIM_14.png" id="14_j1um0"]
+[ext_resource type="Texture2D" uid="uid://jr4exwlslsrq" path="res://assets/animated sprites/DRAGANIM/DRAGANIM_15.png" id="15_i0y7m"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_tg0tk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_xf8vw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_g4byk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_t54wc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_hotxd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_8uy1d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_8fdl8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_gqtoo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_bm5sg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_xduvn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_ggi7k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_xdv3o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_ppbxf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_j1um0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_i0y7m")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

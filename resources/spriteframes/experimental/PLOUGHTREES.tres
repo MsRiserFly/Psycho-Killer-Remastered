@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bgpjtka26ykgt"]
+
+[ext_resource type="Texture2D" uid="uid://cd8hrgjh4thib" path="res://assets/animated sprites/PLOUGHTREES/PLOUGHTREES_01.png" id="1_hhige"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_hhige")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

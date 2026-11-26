@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://74jsmsaa80jc"]
+
+[ext_resource type="Texture2D" uid="uid://bqbl2b86fl1yu" path="res://assets/animated sprites/WOODSLINKPIC/WOODSLINKPIC_01.png" id="1_yvu07"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_yvu07")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

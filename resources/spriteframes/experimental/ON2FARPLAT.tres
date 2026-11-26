@@ -1,0 +1,70 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bludobvttb8ay"]
+
+[ext_resource type="Texture2D" uid="uid://c3abugdq4m0lf" path="res://assets/animated sprites/ON2FARPLAT/ON2FARPLAT_01.png" id="1_bviuh"]
+[ext_resource type="Texture2D" uid="uid://cibtgycg1nkdb" path="res://assets/animated sprites/ON2FARPLAT/ON2FARPLAT_02.png" id="2_jgfmj"]
+[ext_resource type="Texture2D" uid="uid://bxurj6cygw8xh" path="res://assets/animated sprites/ON2FARPLAT/ON2FARPLAT_03.png" id="3_edfk3"]
+[ext_resource type="Texture2D" uid="uid://cuv2a1ot3ly45" path="res://assets/animated sprites/ON2FARPLAT/ON2FARPLAT_04.png" id="4_e8nk4"]
+[ext_resource type="Texture2D" uid="uid://cbejbts65ub5k" path="res://assets/animated sprites/ON2FARPLAT/ON2FARPLAT_05.png" id="5_fk6vs"]
+[ext_resource type="Texture2D" uid="uid://c121l7le6mout" path="res://assets/animated sprites/ON2FARPLAT/ON2FARPLAT_06.png" id="6_jv825"]
+[ext_resource type="Texture2D" uid="uid://cndpr5tdp5vti" path="res://assets/animated sprites/ON2FARPLAT/ON2FARPLAT_07.png" id="7_g316f"]
+[ext_resource type="Texture2D" uid="uid://n0k7s4vkx4vq" path="res://assets/animated sprites/ON2FARPLAT/ON2FARPLAT_08.png" id="8_rywk2"]
+[ext_resource type="Texture2D" uid="uid://bwplaekcs3jqx" path="res://assets/animated sprites/ON2FARPLAT/ON2FARPLAT_09.png" id="9_sd0nd"]
+[ext_resource type="Texture2D" uid="uid://c6kngtwvaq2du" path="res://assets/animated sprites/ON2FARPLAT/ON2FARPLAT_10.png" id="10_asn13"]
+[ext_resource type="Texture2D" uid="uid://c1nb37sn4s56e" path="res://assets/animated sprites/ON2FARPLAT/ON2FARPLAT_11.png" id="11_xtpe0"]
+[ext_resource type="Texture2D" uid="uid://j20o0mcb68lm" path="res://assets/animated sprites/ON2FARPLAT/ON2FARPLAT_12.png" id="12_8a5y1"]
+[ext_resource type="Texture2D" uid="uid://dd4wviwce852w" path="res://assets/animated sprites/ON2FARPLAT/ON2FARPLAT_13.png" id="13_487db"]
+[ext_resource type="Texture2D" uid="uid://d0pkflwirw5pa" path="res://assets/animated sprites/ON2FARPLAT/ON2FARPLAT_14.png" id="14_woomd"]
+[ext_resource type="Texture2D" uid="uid://bl31sx760ifbc" path="res://assets/animated sprites/ON2FARPLAT/ON2FARPLAT_15.png" id="15_m4j2c"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_bviuh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_jgfmj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_edfk3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_e8nk4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_fk6vs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_jv825")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_g316f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_rywk2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_sd0nd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_asn13")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_xtpe0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_8a5y1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_487db")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_woomd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_m4j2c")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

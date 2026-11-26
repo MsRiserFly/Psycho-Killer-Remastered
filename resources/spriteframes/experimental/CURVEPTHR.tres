@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://djatce63iarp7"]
+
+[ext_resource type="Texture2D" uid="uid://bjcue1ysp5ch2" path="res://assets/animated sprites/CURVEPTHR/CURVEPTHR_01.png" id="1_0fkpv"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_0fkpv")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

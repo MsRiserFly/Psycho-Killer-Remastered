@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://fx8gju63gsg6"]
+
+[ext_resource type="Texture2D" uid="uid://dup84xqecgp1e" path="res://assets/animated sprites/DASHCNTR/DASHCNTR_01.png" id="1_r8b4y"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_r8b4y")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

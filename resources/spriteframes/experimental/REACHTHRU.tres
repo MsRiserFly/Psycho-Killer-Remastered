@@ -1,0 +1,70 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://c3w0uh4twk8xj"]
+
+[ext_resource type="Texture2D" uid="uid://prv8fpcfbel8" path="res://assets/animated sprites/REACHTHRU/REACHTHRU_01.png" id="1_1bpau"]
+[ext_resource type="Texture2D" uid="uid://m7se6e134wxv" path="res://assets/animated sprites/REACHTHRU/REACHTHRU_02.png" id="2_crf00"]
+[ext_resource type="Texture2D" uid="uid://dpdqx0lij5xg" path="res://assets/animated sprites/REACHTHRU/REACHTHRU_03.png" id="3_vswha"]
+[ext_resource type="Texture2D" uid="uid://d27mdctvnsx88" path="res://assets/animated sprites/REACHTHRU/REACHTHRU_04.png" id="4_j6qt3"]
+[ext_resource type="Texture2D" uid="uid://j3paaaobyjq0" path="res://assets/animated sprites/REACHTHRU/REACHTHRU_05.png" id="5_u78aw"]
+[ext_resource type="Texture2D" uid="uid://h8dwkhn6ftqf" path="res://assets/animated sprites/REACHTHRU/REACHTHRU_06.png" id="6_vc2xl"]
+[ext_resource type="Texture2D" uid="uid://cbyyinojkdb30" path="res://assets/animated sprites/REACHTHRU/REACHTHRU_07.png" id="7_tqkvp"]
+[ext_resource type="Texture2D" uid="uid://bnvx2beirdj0i" path="res://assets/animated sprites/REACHTHRU/REACHTHRU_08.png" id="8_v8p7f"]
+[ext_resource type="Texture2D" uid="uid://de34k2kbha5tt" path="res://assets/animated sprites/REACHTHRU/REACHTHRU_09.png" id="9_kyeus"]
+[ext_resource type="Texture2D" uid="uid://deenlngd0gyd3" path="res://assets/animated sprites/REACHTHRU/REACHTHRU_10.png" id="10_82war"]
+[ext_resource type="Texture2D" uid="uid://cfk38uaa0osp5" path="res://assets/animated sprites/REACHTHRU/REACHTHRU_11.png" id="11_6wpx5"]
+[ext_resource type="Texture2D" uid="uid://bhc1lqun5eifw" path="res://assets/animated sprites/REACHTHRU/REACHTHRU_12.png" id="12_dsuth"]
+[ext_resource type="Texture2D" uid="uid://h3oh4alb726o" path="res://assets/animated sprites/REACHTHRU/REACHTHRU_13.png" id="13_a4lb7"]
+[ext_resource type="Texture2D" uid="uid://ccpb7okhwhvc4" path="res://assets/animated sprites/REACHTHRU/REACHTHRU_14.png" id="14_478o4"]
+[ext_resource type="Texture2D" uid="uid://hc616gegukf8" path="res://assets/animated sprites/REACHTHRU/REACHTHRU_15.png" id="15_fqtoj"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_1bpau")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_crf00")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_vswha")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_j6qt3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_u78aw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_vc2xl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_tqkvp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_v8p7f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_kyeus")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_82war")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_6wpx5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_dsuth")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_a4lb7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_478o4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_fqtoj")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

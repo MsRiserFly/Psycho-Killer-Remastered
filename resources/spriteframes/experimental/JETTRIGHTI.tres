@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://vtgow4w3wgpd"]
+
+[ext_resource type="Texture2D" uid="uid://3skrdr05br6u" path="res://assets/animated sprites/JETTRIGHTI/JETTRIGHTI_01.png" id="1_irslg"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_irslg")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://gf156pepmem0"]
+
+[ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://scripts/custom classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="1_ebefg"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_5hgee"]
+load_path = "res://.godot/imported/frame_1.png-0ec18d347689b42dc5a1b4b918074c86.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qetgx"]
+size = Vector2(293, 115)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xsilq"]
+size = Vector2(293, 115)
+
+[node name="MainMenu" type="TextureRect" unique_id=931137821]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("CompressedTexture2D_5hgee")
+
+[node name="tutorial" type="Area2D" parent="." unique_id=1468791512]
+script = ExtResource("1_ebefg")
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="tutorial" unique_id=1783313064]
+position = Vector2(218.5, 558.5)
+shape = SubResource("RectangleShape2D_qetgx")
+
+[node name="Begin game" type="Area2D" parent="." unique_id=123261459]
+script = ExtResource("1_ebefg")
+next_choiced_scene = "uid://mg5wnk22gmy3"
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Begin game" unique_id=1307534689]
+position = Vector2(923, 558.5)
+shape = SubResource("RectangleShape2D_xsilq")

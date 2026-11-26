@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://c4resxfqs4ir3"]
+
+[ext_resource type="Texture2D" uid="uid://cack0pigwrltw" path="res://assets/animated sprites/B4BRIDGE/B4BRIDGE_01.png" id="1_4al84"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_4al84")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

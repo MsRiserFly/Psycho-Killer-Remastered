@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dj2hhbo6cuvi2"]
+
+[ext_resource type="Texture2D" uid="uid://crx128hddm81u" path="res://assets/animated sprites/DISRIVER/DISRIVER_01.png" id="1_5rqkt"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_5rqkt")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

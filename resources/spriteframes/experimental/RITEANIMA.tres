@@ -1,0 +1,46 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://nr1j7ekwwlai"]
+
+[ext_resource type="Texture2D" uid="uid://b58kserpng53p" path="res://assets/animated sprites/RITEANIMA/RITEANIMA_01.png" id="1_d2ft2"]
+[ext_resource type="Texture2D" uid="uid://bwm30mu24xgdd" path="res://assets/animated sprites/RITEANIMA/RITEANIMA_02.png" id="2_s0uek"]
+[ext_resource type="Texture2D" uid="uid://dvqik0orbaw1p" path="res://assets/animated sprites/RITEANIMA/RITEANIMA_03.png" id="3_8acvr"]
+[ext_resource type="Texture2D" uid="uid://ugt0t8r7rxcq" path="res://assets/animated sprites/RITEANIMA/RITEANIMA_04.png" id="4_ymccp"]
+[ext_resource type="Texture2D" uid="uid://5tregf7c4jb" path="res://assets/animated sprites/RITEANIMA/RITEANIMA_05.png" id="5_xuvl4"]
+[ext_resource type="Texture2D" uid="uid://chodaw6tta4et" path="res://assets/animated sprites/RITEANIMA/RITEANIMA_06.png" id="6_76rkp"]
+[ext_resource type="Texture2D" uid="uid://c8ydgoqip0q57" path="res://assets/animated sprites/RITEANIMA/RITEANIMA_07.png" id="7_gru6h"]
+[ext_resource type="Texture2D" uid="uid://c1dhnkgn0r4t1" path="res://assets/animated sprites/RITEANIMA/RITEANIMA_08.png" id="8_yib3t"]
+[ext_resource type="Texture2D" uid="uid://bjnhyrs4jvjry" path="res://assets/animated sprites/RITEANIMA/RITEANIMA_09.png" id="9_5xi5y"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_d2ft2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_s0uek")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_8acvr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ymccp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_xuvl4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_76rkp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_gru6h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_yib3t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_5xi5y")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

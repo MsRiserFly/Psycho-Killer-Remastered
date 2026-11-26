@@ -1,0 +1,58 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cl0vanr5dmpo"]
+
+[ext_resource type="Texture2D" uid="uid://q5xq2m3au3dc" path="res://assets/animated sprites/YESANIM/YESANIM_01.png" id="1_iji5t"]
+[ext_resource type="Texture2D" uid="uid://c80dh3krle11v" path="res://assets/animated sprites/YESANIM/YESANIM_02.png" id="2_c1hgp"]
+[ext_resource type="Texture2D" uid="uid://cg55l7njgdtw7" path="res://assets/animated sprites/YESANIM/YESANIM_03.png" id="3_mlidh"]
+[ext_resource type="Texture2D" uid="uid://cs5kklxwhltsm" path="res://assets/animated sprites/YESANIM/YESANIM_04.png" id="4_1r1i1"]
+[ext_resource type="Texture2D" uid="uid://cgqrlc65cvyox" path="res://assets/animated sprites/YESANIM/YESANIM_05.png" id="5_3edt7"]
+[ext_resource type="Texture2D" uid="uid://c6k02cr6cekab" path="res://assets/animated sprites/YESANIM/YESANIM_06.png" id="6_ynl05"]
+[ext_resource type="Texture2D" uid="uid://cblg2vdtlsaxn" path="res://assets/animated sprites/YESANIM/YESANIM_07.png" id="7_310ek"]
+[ext_resource type="Texture2D" uid="uid://c5erjpg08rvwh" path="res://assets/animated sprites/YESANIM/YESANIM_08.png" id="8_3ivh5"]
+[ext_resource type="Texture2D" uid="uid://bxmyosa0b6qvl" path="res://assets/animated sprites/YESANIM/YESANIM_09.png" id="9_sprnd"]
+[ext_resource type="Texture2D" uid="uid://bc2nd3jnm3d1" path="res://assets/animated sprites/YESANIM/YESANIM_10.png" id="10_fxhce"]
+[ext_resource type="Texture2D" uid="uid://cpgml1eecbraa" path="res://assets/animated sprites/YESANIM/YESANIM_11.png" id="11_7bmeu"]
+[ext_resource type="Texture2D" uid="uid://bfve6ok82dsh" path="res://assets/animated sprites/YESANIM/YESANIM_12.png" id="12_j8x86"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_iji5t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_c1hgp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_mlidh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_1r1i1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_3edt7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_ynl05")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_310ek")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_3ivh5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_sprnd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_fxhce")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_7bmeu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_j8x86")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://deg8hs4e5bv78"]
+
+[ext_resource type="Texture2D" uid="uid://dsb42mxt6ytkx" path="res://assets/animated sprites/LOOKATLAKE/LOOKATLAKE_01.png" id="1_4owwa"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_4owwa")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

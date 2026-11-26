@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://ddiof45n4k7db"]
+
+[ext_resource type="Texture2D" uid="uid://b3k4qs6wktcei" path="res://assets/animated sprites/CHEVLOCKED/CHEVLOCKED_01.png" id="1_nglcs"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_nglcs")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://c3l7o7hbddupu"]
+
+[ext_resource type="Texture2D" uid="uid://1yg3uy8mwm2b" path="res://assets/animated sprites/CLOSEUPS/CLOSEUPS_01.png" id="1_flmsc"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_flmsc")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

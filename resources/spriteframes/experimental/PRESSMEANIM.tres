@@ -1,0 +1,30 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cs6mu5hvpkp7y"]
+
+[ext_resource type="Texture2D" uid="uid://eciycdqgelbj" path="res://assets/animated sprites/PRESSMEANIM/PRESSMEANIM_01.png" id="1_nsv0j"]
+[ext_resource type="Texture2D" uid="uid://dl5gvkjp1hfsv" path="res://assets/animated sprites/PRESSMEANIM/PRESSMEANIM_02.png" id="2_bo0dy"]
+[ext_resource type="Texture2D" uid="uid://2abrug30f6tu" path="res://assets/animated sprites/PRESSMEANIM/PRESSMEANIM_03.png" id="3_iwumy"]
+[ext_resource type="Texture2D" uid="uid://d0oxh6yhcypqw" path="res://assets/animated sprites/PRESSMEANIM/PRESSMEANIM_04.png" id="4_knr4w"]
+[ext_resource type="Texture2D" uid="uid://dc523o0ekiqrm" path="res://assets/animated sprites/PRESSMEANIM/PRESSMEANIM_05.png" id="5_2gu3w"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_nsv0j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_bo0dy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_iwumy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_knr4w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_2gu3w")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

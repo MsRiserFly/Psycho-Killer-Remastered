@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://chn8ky827g12c"]
+
+[ext_resource type="Texture2D" uid="uid://c32o81q331nrk" path="res://assets/animated sprites/FERNTREV/FERNTREV_01.png" id="1_ionw6"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_ionw6")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

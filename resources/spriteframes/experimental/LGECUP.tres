@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dhlihru07w3nf"]
+
+[ext_resource type="Texture2D" uid="uid://dwq46ntrwbqhl" path="res://assets/animated sprites/LGECUP/LGECUP_01.png" id="1_illdg"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_illdg")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

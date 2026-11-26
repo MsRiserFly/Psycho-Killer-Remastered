@@ -1,0 +1,62 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://1rt2lf4d12mx"]
+
+[ext_resource type="Texture2D" uid="uid://ckcpi30pyfsua" path="res://assets/animated sprites/CREDANIM08/CREDANIM08_01.png" id="1_5ieu5"]
+[ext_resource type="Texture2D" uid="uid://bioofl53fsgav" path="res://assets/animated sprites/CREDANIM08/CREDANIM08_02.png" id="2_jxat0"]
+[ext_resource type="Texture2D" uid="uid://djqu1ibwhffpa" path="res://assets/animated sprites/CREDANIM08/CREDANIM08_03.png" id="3_ptdwx"]
+[ext_resource type="Texture2D" uid="uid://bsjwjopas02ka" path="res://assets/animated sprites/CREDANIM08/CREDANIM08_04.png" id="4_wy4ov"]
+[ext_resource type="Texture2D" uid="uid://c50hnw7heqx3s" path="res://assets/animated sprites/CREDANIM08/CREDANIM08_05.png" id="5_qx1sy"]
+[ext_resource type="Texture2D" uid="uid://dnksmb8o4iofq" path="res://assets/animated sprites/CREDANIM08/CREDANIM08_06.png" id="6_4f6eo"]
+[ext_resource type="Texture2D" uid="uid://cavhodo4es11j" path="res://assets/animated sprites/CREDANIM08/CREDANIM08_07.png" id="7_mbysg"]
+[ext_resource type="Texture2D" uid="uid://dvgbqm07ekx6s" path="res://assets/animated sprites/CREDANIM08/CREDANIM08_08.png" id="8_glo8p"]
+[ext_resource type="Texture2D" uid="uid://bvex6dhpivp6n" path="res://assets/animated sprites/CREDANIM08/CREDANIM08_09.png" id="9_p7n1f"]
+[ext_resource type="Texture2D" uid="uid://duhe10ongdolw" path="res://assets/animated sprites/CREDANIM08/CREDANIM08_10.png" id="10_uwpnr"]
+[ext_resource type="Texture2D" uid="uid://ygx8basg82y1" path="res://assets/animated sprites/CREDANIM08/CREDANIM08_11.png" id="11_7prc2"]
+[ext_resource type="Texture2D" uid="uid://dua2hpis0pm30" path="res://assets/animated sprites/CREDANIM08/CREDANIM08_12.png" id="12_w37do"]
+[ext_resource type="Texture2D" uid="uid://bhnmdspdrptv2" path="res://assets/animated sprites/CREDANIM08/CREDANIM08_13.png" id="13_0max7"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_5ieu5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_jxat0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_ptdwx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_wy4ov")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_qx1sy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_4f6eo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_mbysg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_glo8p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_p7n1f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_uwpnr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_7prc2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_w37do")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_0max7")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

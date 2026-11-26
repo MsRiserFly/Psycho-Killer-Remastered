@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://be2chox6ren4g"]
+
+[ext_resource type="Texture2D" uid="uid://cpyg1r4mivf1p" path="res://assets/animated sprites/COWSRUS/COWSRUS_01.png" id="1_1wcxe"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_1wcxe")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

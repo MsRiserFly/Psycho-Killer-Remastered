@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cc7gxvg8o76q1"]
+
+[ext_resource type="Texture2D" uid="uid://cafnsirjw2b4b" path="res://assets/animated sprites/DASHLEFT/DASHLEFT_01.png" id="1_5ow1j"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_5ow1j")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

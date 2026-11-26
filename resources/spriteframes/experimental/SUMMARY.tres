@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://jj4cuo0tx31r"]
+
+[ext_resource type="Texture2D" uid="uid://tvdauqws55ld" path="res://assets/animated sprites/SUMMARY/SUMMARY_01.png" id="1_a7gga"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_a7gga")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

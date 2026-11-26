@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://babl8ilfew2it"]
+
+[ext_resource type="Texture2D" uid="uid://valtpowmvko5" path="res://assets/animated sprites/SUNFOREST/SUNFOREST_01.png" id="1_wono0"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_wono0")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

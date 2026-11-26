@@ -1,0 +1,70 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cu12mjw5iiqxa"]
+
+[ext_resource type="Texture2D" uid="uid://by5703c1mdp46" path="res://assets/animated sprites/ANICHAZTILT/ANICHAZTILT_01.png" id="1_cfhvb"]
+[ext_resource type="Texture2D" uid="uid://ts3b0ykgodmk" path="res://assets/animated sprites/ANICHAZTILT/ANICHAZTILT_02.png" id="2_3lkbm"]
+[ext_resource type="Texture2D" uid="uid://c1n4no0w76hse" path="res://assets/animated sprites/ANICHAZTILT/ANICHAZTILT_03.png" id="3_kdcw5"]
+[ext_resource type="Texture2D" uid="uid://cyng4dro2o2x4" path="res://assets/animated sprites/ANICHAZTILT/ANICHAZTILT_04.png" id="4_v1sui"]
+[ext_resource type="Texture2D" uid="uid://baffpnc1bgebf" path="res://assets/animated sprites/ANICHAZTILT/ANICHAZTILT_05.png" id="5_d1nbg"]
+[ext_resource type="Texture2D" uid="uid://mtnf6jistoai" path="res://assets/animated sprites/ANICHAZTILT/ANICHAZTILT_06.png" id="6_dbn80"]
+[ext_resource type="Texture2D" uid="uid://ck8pk1e0ca7rm" path="res://assets/animated sprites/ANICHAZTILT/ANICHAZTILT_07.png" id="7_i0run"]
+[ext_resource type="Texture2D" uid="uid://ccurt6vkwrxrx" path="res://assets/animated sprites/ANICHAZTILT/ANICHAZTILT_08.png" id="8_ham1j"]
+[ext_resource type="Texture2D" uid="uid://b7w4nooailq2h" path="res://assets/animated sprites/ANICHAZTILT/ANICHAZTILT_09.png" id="9_1l06v"]
+[ext_resource type="Texture2D" uid="uid://bhcrqddqs8jap" path="res://assets/animated sprites/ANICHAZTILT/ANICHAZTILT_10.png" id="10_f6nqh"]
+[ext_resource type="Texture2D" uid="uid://cn4cf2w7tvs7j" path="res://assets/animated sprites/ANICHAZTILT/ANICHAZTILT_11.png" id="11_bdvet"]
+[ext_resource type="Texture2D" uid="uid://dco8s2ex8xen6" path="res://assets/animated sprites/ANICHAZTILT/ANICHAZTILT_12.png" id="12_6yph4"]
+[ext_resource type="Texture2D" uid="uid://cfu722rmijeg5" path="res://assets/animated sprites/ANICHAZTILT/ANICHAZTILT_13.png" id="13_fgjkn"]
+[ext_resource type="Texture2D" uid="uid://itw6pwba47vf" path="res://assets/animated sprites/ANICHAZTILT/ANICHAZTILT_14.png" id="14_846x8"]
+[ext_resource type="Texture2D" uid="uid://6koo8s7bafnt" path="res://assets/animated sprites/ANICHAZTILT/ANICHAZTILT_15.png" id="15_bgmlj"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_cfhvb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_3lkbm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_kdcw5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_v1sui")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_d1nbg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_dbn80")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_i0run")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_ham1j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_1l06v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_f6nqh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_bdvet")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_6yph4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_fgjkn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_846x8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_bgmlj")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

@@ -1,0 +1,70 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bqdghb2bck4yi"]
+
+[ext_resource type="Texture2D" uid="uid://dg407l005tl5p" path="res://assets/animated sprites/FALLENSTAB/FALLENSTAB_01.png" id="1_1hgsj"]
+[ext_resource type="Texture2D" uid="uid://i2ubjiv8dh8k" path="res://assets/animated sprites/FALLENSTAB/FALLENSTAB_02.png" id="2_nr3fr"]
+[ext_resource type="Texture2D" uid="uid://3ealnboq30mu" path="res://assets/animated sprites/FALLENSTAB/FALLENSTAB_03.png" id="3_rnmdj"]
+[ext_resource type="Texture2D" uid="uid://o4hl1s4ke3lq" path="res://assets/animated sprites/FALLENSTAB/FALLENSTAB_04.png" id="4_xx4fo"]
+[ext_resource type="Texture2D" uid="uid://bgxtg1der8dm2" path="res://assets/animated sprites/FALLENSTAB/FALLENSTAB_05.png" id="5_4h6qu"]
+[ext_resource type="Texture2D" uid="uid://btm5wyyw6k6bx" path="res://assets/animated sprites/FALLENSTAB/FALLENSTAB_06.png" id="6_hcn7e"]
+[ext_resource type="Texture2D" uid="uid://t0chnoblvvb" path="res://assets/animated sprites/FALLENSTAB/FALLENSTAB_07.png" id="7_0evx0"]
+[ext_resource type="Texture2D" uid="uid://vdgx56bhjnvg" path="res://assets/animated sprites/FALLENSTAB/FALLENSTAB_08.png" id="8_ua7tq"]
+[ext_resource type="Texture2D" uid="uid://cw8eygm3lglpn" path="res://assets/animated sprites/FALLENSTAB/FALLENSTAB_09.png" id="9_qqsxg"]
+[ext_resource type="Texture2D" uid="uid://da52jj86c1h2j" path="res://assets/animated sprites/FALLENSTAB/FALLENSTAB_10.png" id="10_dtfne"]
+[ext_resource type="Texture2D" uid="uid://dqxir7s1ka5u5" path="res://assets/animated sprites/FALLENSTAB/FALLENSTAB_11.png" id="11_661c7"]
+[ext_resource type="Texture2D" uid="uid://c3c15oxjlcrs0" path="res://assets/animated sprites/FALLENSTAB/FALLENSTAB_12.png" id="12_mijef"]
+[ext_resource type="Texture2D" uid="uid://ce28cooht70gb" path="res://assets/animated sprites/FALLENSTAB/FALLENSTAB_13.png" id="13_g5efe"]
+[ext_resource type="Texture2D" uid="uid://ctaemun1if0be" path="res://assets/animated sprites/FALLENSTAB/FALLENSTAB_14.png" id="14_hcn27"]
+[ext_resource type="Texture2D" uid="uid://bny6nvctq8okq" path="res://assets/animated sprites/FALLENSTAB/FALLENSTAB_15.png" id="15_ljhyf"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_1hgsj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_nr3fr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_rnmdj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_xx4fo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_4h6qu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_hcn7e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_0evx0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_ua7tq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_qqsxg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_dtfne")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_661c7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_mijef")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_g5efe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_hcn27")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_ljhyf")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

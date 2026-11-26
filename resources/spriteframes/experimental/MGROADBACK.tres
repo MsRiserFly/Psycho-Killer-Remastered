@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bffu24g67jald"]
+
+[ext_resource type="Texture2D" uid="uid://g1s3xdgvtdtf" path="res://assets/animated sprites/MGROADBACK/MGROADBACK_01.png" id="1_qawdi"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_qawdi")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

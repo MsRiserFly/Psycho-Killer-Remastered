@@ -1,0 +1,66 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://byumyqpb4e04p"]
+
+[ext_resource type="Texture2D" uid="uid://n1ohkwg2xr5g" path="res://assets/animated sprites/RUNAWAYANIM/RUNAWAYANIM_01.png" id="1_bgal7"]
+[ext_resource type="Texture2D" uid="uid://bo4nobny02kkq" path="res://assets/animated sprites/RUNAWAYANIM/RUNAWAYANIM_02.png" id="2_6emyh"]
+[ext_resource type="Texture2D" uid="uid://djokytgtskrew" path="res://assets/animated sprites/RUNAWAYANIM/RUNAWAYANIM_03.png" id="3_m2cdm"]
+[ext_resource type="Texture2D" uid="uid://cdmpyw1kdk1ft" path="res://assets/animated sprites/RUNAWAYANIM/RUNAWAYANIM_04.png" id="4_hx0ne"]
+[ext_resource type="Texture2D" uid="uid://c7vq40uxhr7p4" path="res://assets/animated sprites/RUNAWAYANIM/RUNAWAYANIM_05.png" id="5_0dvvj"]
+[ext_resource type="Texture2D" uid="uid://caugjy2im27i4" path="res://assets/animated sprites/RUNAWAYANIM/RUNAWAYANIM_06.png" id="6_tsudr"]
+[ext_resource type="Texture2D" uid="uid://dxn51gv0vy56w" path="res://assets/animated sprites/RUNAWAYANIM/RUNAWAYANIM_07.png" id="7_48dih"]
+[ext_resource type="Texture2D" uid="uid://bwlkyfprihwq3" path="res://assets/animated sprites/RUNAWAYANIM/RUNAWAYANIM_08.png" id="8_fhyw5"]
+[ext_resource type="Texture2D" uid="uid://b1vpn7wvwx2au" path="res://assets/animated sprites/RUNAWAYANIM/RUNAWAYANIM_09.png" id="9_853ij"]
+[ext_resource type="Texture2D" uid="uid://1h2krkqpdf6o" path="res://assets/animated sprites/RUNAWAYANIM/RUNAWAYANIM_10.png" id="10_huua1"]
+[ext_resource type="Texture2D" uid="uid://bxpixxarjqbwc" path="res://assets/animated sprites/RUNAWAYANIM/RUNAWAYANIM_11.png" id="11_u2i6g"]
+[ext_resource type="Texture2D" uid="uid://bmr7rhkoa0dcl" path="res://assets/animated sprites/RUNAWAYANIM/RUNAWAYANIM_12.png" id="12_lt0e3"]
+[ext_resource type="Texture2D" uid="uid://q40lsklrbswb" path="res://assets/animated sprites/RUNAWAYANIM/RUNAWAYANIM_13.png" id="13_b3xnu"]
+[ext_resource type="Texture2D" uid="uid://bjfrsi7lnhcti" path="res://assets/animated sprites/RUNAWAYANIM/RUNAWAYANIM_14.png" id="14_1pvws"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_bgal7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_6emyh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_m2cdm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_hx0ne")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_0dvvj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_tsudr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_48dih")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_fhyw5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_853ij")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_huua1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_u2i6g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_lt0e3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_b3xnu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_1pvws")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

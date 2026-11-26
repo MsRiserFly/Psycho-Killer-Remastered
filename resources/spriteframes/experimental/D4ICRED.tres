@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dbxxqif885xre"]
+
+[ext_resource type="Texture2D" uid="uid://buepgte3637lk" path="res://assets/animated sprites/D4ICRED/D4ICRED_01.png" id="1_3nm8e"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_3nm8e")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 1.0
+}]

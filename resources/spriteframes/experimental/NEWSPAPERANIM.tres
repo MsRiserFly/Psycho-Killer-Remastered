@@ -1,0 +1,154 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bjxsfs6jk3uwu"]
+
+[ext_resource type="Texture2D" uid="uid://bcwl6rbjvdkiu" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_01.png" id="1_uptrw"]
+[ext_resource type="Texture2D" uid="uid://dnypgo1d1yy60" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_02.png" id="2_qhoyd"]
+[ext_resource type="Texture2D" uid="uid://dp5pj4ca3bk6o" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_03.png" id="3_31ygb"]
+[ext_resource type="Texture2D" uid="uid://cruisjs6tpxk" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_04.png" id="4_fvn8b"]
+[ext_resource type="Texture2D" uid="uid://cfymxlrubbksl" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_05.png" id="5_wj8ki"]
+[ext_resource type="Texture2D" uid="uid://cg6eloq4qmj3s" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_06.png" id="6_4oo0r"]
+[ext_resource type="Texture2D" uid="uid://j6lodi2yv1ag" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_07.png" id="7_sufqf"]
+[ext_resource type="Texture2D" uid="uid://cste4h5e6dps8" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_08.png" id="8_batwf"]
+[ext_resource type="Texture2D" uid="uid://ccpb5mkg6hie5" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_09.png" id="9_gbllt"]
+[ext_resource type="Texture2D" uid="uid://blr5rc50cjm0l" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_10.png" id="10_451fd"]
+[ext_resource type="Texture2D" uid="uid://d0uopt8stt27x" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_11.png" id="11_r1ypj"]
+[ext_resource type="Texture2D" uid="uid://bdl1fbyw6l11v" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_12.png" id="12_kfab2"]
+[ext_resource type="Texture2D" uid="uid://b50vj0m2d2bro" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_13.png" id="13_fi4jc"]
+[ext_resource type="Texture2D" uid="uid://cup5execmpyae" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_14.png" id="14_1uefi"]
+[ext_resource type="Texture2D" uid="uid://bay3wb7yykbfg" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_15.png" id="15_6hsb7"]
+[ext_resource type="Texture2D" uid="uid://clcbu35v7nn2f" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_16.png" id="16_grmpa"]
+[ext_resource type="Texture2D" uid="uid://xpy318veyptf" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_17.png" id="17_src4b"]
+[ext_resource type="Texture2D" uid="uid://d0imeyk55k500" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_18.png" id="18_6lo52"]
+[ext_resource type="Texture2D" uid="uid://dh1771x1eegiv" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_19.png" id="19_geylk"]
+[ext_resource type="Texture2D" uid="uid://dihrig8bqao44" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_20.png" id="20_uo8a2"]
+[ext_resource type="Texture2D" uid="uid://do0k5gake3pux" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_21.png" id="21_20q3g"]
+[ext_resource type="Texture2D" uid="uid://blh6fjvvcwc8" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_22.png" id="22_tusel"]
+[ext_resource type="Texture2D" uid="uid://c5hhbnugqwkfi" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_23.png" id="23_codqv"]
+[ext_resource type="Texture2D" uid="uid://c821kjvg7kvdy" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_24.png" id="24_evvwg"]
+[ext_resource type="Texture2D" uid="uid://br4d73rhoo188" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_25.png" id="25_cep44"]
+[ext_resource type="Texture2D" uid="uid://211mqlplwojr" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_26.png" id="26_gy24h"]
+[ext_resource type="Texture2D" uid="uid://bu81u57r3sqdv" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_27.png" id="27_j4lue"]
+[ext_resource type="Texture2D" uid="uid://c2oljid0qurb3" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_28.png" id="28_qyne5"]
+[ext_resource type="Texture2D" uid="uid://btg2ap7c76exa" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_29.png" id="29_5tpj2"]
+[ext_resource type="Texture2D" uid="uid://dv0t55gwhh3hi" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_30.png" id="30_gk3t6"]
+[ext_resource type="Texture2D" uid="uid://bfg3iyfm6k3wv" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_31.png" id="31_vw18p"]
+[ext_resource type="Texture2D" uid="uid://cr1hl2uhgdkq1" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_32.png" id="32_tlqs4"]
+[ext_resource type="Texture2D" uid="uid://cksbe2ai5anjm" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_33.png" id="33_uhi0p"]
+[ext_resource type="Texture2D" uid="uid://cdo51cl7ha0gi" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_34.png" id="34_j3ciw"]
+[ext_resource type="Texture2D" uid="uid://cn8ly2hh8yj22" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_35.png" id="35_npvgc"]
+[ext_resource type="Texture2D" uid="uid://ce4yktkl18fyd" path="res://assets/animated sprites/NEWSPAPERANIM/NEWSPAPERANIM_36.png" id="36_dd04c"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_uptrw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_qhoyd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_31ygb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_fvn8b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_wj8ki")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_4oo0r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_sufqf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_batwf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_gbllt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_451fd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_r1ypj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_kfab2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_fi4jc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_1uefi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_6hsb7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_grmpa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_src4b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_6lo52")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_geylk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_uo8a2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_20q3g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_tusel")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_codqv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_evvwg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_cep44")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_gy24h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_j4lue")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_qyne5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_5tpj2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_gk3t6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_vw18p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_tlqs4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_uhi0p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_j3ciw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_npvgc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_dd04c")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

@@ -1,0 +1,70 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://depklxvok7auk"]
+
+[ext_resource type="Texture2D" uid="uid://chi2cdx6kucs2" path="res://assets/animated sprites/ESCAPING/ESCAPING_01.png" id="1_7xrag"]
+[ext_resource type="Texture2D" uid="uid://bmsnvstfbtm7s" path="res://assets/animated sprites/ESCAPING/ESCAPING_02.png" id="2_4alcm"]
+[ext_resource type="Texture2D" uid="uid://u0unlin1pr17" path="res://assets/animated sprites/ESCAPING/ESCAPING_03.png" id="3_t8s3y"]
+[ext_resource type="Texture2D" uid="uid://7cakd64g2jb5" path="res://assets/animated sprites/ESCAPING/ESCAPING_04.png" id="4_s6bop"]
+[ext_resource type="Texture2D" uid="uid://evbxae6pi0nq" path="res://assets/animated sprites/ESCAPING/ESCAPING_05.png" id="5_vunpy"]
+[ext_resource type="Texture2D" uid="uid://yfpbvrk6lrmu" path="res://assets/animated sprites/ESCAPING/ESCAPING_06.png" id="6_i3qfq"]
+[ext_resource type="Texture2D" uid="uid://dpnep0d23vxxo" path="res://assets/animated sprites/ESCAPING/ESCAPING_07.png" id="7_otl1l"]
+[ext_resource type="Texture2D" uid="uid://bjnoj0u0irgtp" path="res://assets/animated sprites/ESCAPING/ESCAPING_08.png" id="8_sev34"]
+[ext_resource type="Texture2D" uid="uid://dpbedskgkbbhm" path="res://assets/animated sprites/ESCAPING/ESCAPING_09.png" id="9_pta2a"]
+[ext_resource type="Texture2D" uid="uid://cg11g2d7ieyjc" path="res://assets/animated sprites/ESCAPING/ESCAPING_10.png" id="10_rbise"]
+[ext_resource type="Texture2D" uid="uid://ci53nwulusiem" path="res://assets/animated sprites/ESCAPING/ESCAPING_11.png" id="11_gytxr"]
+[ext_resource type="Texture2D" uid="uid://cmy7fpdoh01hx" path="res://assets/animated sprites/ESCAPING/ESCAPING_12.png" id="12_qed33"]
+[ext_resource type="Texture2D" uid="uid://dsc0e37rgmebd" path="res://assets/animated sprites/ESCAPING/ESCAPING_13.png" id="13_8jrjq"]
+[ext_resource type="Texture2D" uid="uid://chhq5k1bqxoal" path="res://assets/animated sprites/ESCAPING/ESCAPING_14.png" id="14_qybqx"]
+[ext_resource type="Texture2D" uid="uid://coegit1y0gahv" path="res://assets/animated sprites/ESCAPING/ESCAPING_15.png" id="15_727ni"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_7xrag")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_4alcm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_t8s3y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_s6bop")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_vunpy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_i3qfq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_otl1l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_sev34")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_pta2a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_rbise")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_gytxr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_qed33")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_8jrjq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_qybqx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_727ni")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

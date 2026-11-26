@@ -1,0 +1,70 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dtxj31okieblt"]
+
+[ext_resource type="Texture2D" uid="uid://c2swhg1bct0tv" path="res://assets/animated sprites/DRIVINGANIM/DRIVINGANIM_01.png" id="1_cxiq2"]
+[ext_resource type="Texture2D" uid="uid://dq15ykyppnryj" path="res://assets/animated sprites/DRIVINGANIM/DRIVINGANIM_02.png" id="2_bmlio"]
+[ext_resource type="Texture2D" uid="uid://bxsrkgvsh1w5o" path="res://assets/animated sprites/DRIVINGANIM/DRIVINGANIM_03.png" id="3_6s5pj"]
+[ext_resource type="Texture2D" uid="uid://bi0orrr72o3h4" path="res://assets/animated sprites/DRIVINGANIM/DRIVINGANIM_04.png" id="4_csvor"]
+[ext_resource type="Texture2D" uid="uid://ch25rocoskblr" path="res://assets/animated sprites/DRIVINGANIM/DRIVINGANIM_05.png" id="5_dckco"]
+[ext_resource type="Texture2D" uid="uid://bk7waqg4fx1k" path="res://assets/animated sprites/DRIVINGANIM/DRIVINGANIM_06.png" id="6_x8e66"]
+[ext_resource type="Texture2D" uid="uid://dlhn6jo44mj8m" path="res://assets/animated sprites/DRIVINGANIM/DRIVINGANIM_07.png" id="7_6b7eo"]
+[ext_resource type="Texture2D" uid="uid://ckrqhoqp5ollc" path="res://assets/animated sprites/DRIVINGANIM/DRIVINGANIM_08.png" id="8_d0sne"]
+[ext_resource type="Texture2D" uid="uid://c5iyl73mq56yi" path="res://assets/animated sprites/DRIVINGANIM/DRIVINGANIM_09.png" id="9_gu0t7"]
+[ext_resource type="Texture2D" uid="uid://q43bmnrl7f3o" path="res://assets/animated sprites/DRIVINGANIM/DRIVINGANIM_10.png" id="10_a1vov"]
+[ext_resource type="Texture2D" uid="uid://byiorjxtns8xl" path="res://assets/animated sprites/DRIVINGANIM/DRIVINGANIM_11.png" id="11_q07ab"]
+[ext_resource type="Texture2D" uid="uid://okcju43stoy4" path="res://assets/animated sprites/DRIVINGANIM/DRIVINGANIM_12.png" id="12_ddgt5"]
+[ext_resource type="Texture2D" uid="uid://7wnlpq86kof4" path="res://assets/animated sprites/DRIVINGANIM/DRIVINGANIM_13.png" id="13_jv42l"]
+[ext_resource type="Texture2D" uid="uid://bpvfooireti1j" path="res://assets/animated sprites/DRIVINGANIM/DRIVINGANIM_14.png" id="14_ftcc5"]
+[ext_resource type="Texture2D" uid="uid://b5ct351tv2cqv" path="res://assets/animated sprites/DRIVINGANIM/DRIVINGANIM_15.png" id="15_8f75t"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_cxiq2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_bmlio")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_6s5pj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_csvor")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_dckco")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_x8e66")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_6b7eo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_d0sne")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_gu0t7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_a1vov")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_q07ab")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_ddgt5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_jv42l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_ftcc5")
+}, {
+"duration": 12.0,
+"texture": ExtResource("15_8f75t")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

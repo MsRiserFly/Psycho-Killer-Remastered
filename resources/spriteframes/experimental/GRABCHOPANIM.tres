@@ -1,0 +1,70 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://d1886ovvqshnt"]
+
+[ext_resource type="Texture2D" uid="uid://cpgb066f46cm4" path="res://assets/animated sprites/GRABCHOPANIM/GRABCHOPANIM_01.png" id="1_6e611"]
+[ext_resource type="Texture2D" uid="uid://80bduljcw16v" path="res://assets/animated sprites/GRABCHOPANIM/GRABCHOPANIM_02.png" id="2_sn41o"]
+[ext_resource type="Texture2D" uid="uid://bw6xiu5nodx65" path="res://assets/animated sprites/GRABCHOPANIM/GRABCHOPANIM_03.png" id="3_phw8y"]
+[ext_resource type="Texture2D" uid="uid://cepgg6cbmrnvv" path="res://assets/animated sprites/GRABCHOPANIM/GRABCHOPANIM_04.png" id="4_s2j8b"]
+[ext_resource type="Texture2D" uid="uid://dde1qk03jncrd" path="res://assets/animated sprites/GRABCHOPANIM/GRABCHOPANIM_05.png" id="5_4un5w"]
+[ext_resource type="Texture2D" uid="uid://csd86m8fgykp6" path="res://assets/animated sprites/GRABCHOPANIM/GRABCHOPANIM_06.png" id="6_xnqvb"]
+[ext_resource type="Texture2D" uid="uid://cr1sk3y1vnaau" path="res://assets/animated sprites/GRABCHOPANIM/GRABCHOPANIM_07.png" id="7_qtcxx"]
+[ext_resource type="Texture2D" uid="uid://sk2rf01mn8l4" path="res://assets/animated sprites/GRABCHOPANIM/GRABCHOPANIM_08.png" id="8_uw02a"]
+[ext_resource type="Texture2D" uid="uid://b78qu5s6v55sv" path="res://assets/animated sprites/GRABCHOPANIM/GRABCHOPANIM_09.png" id="9_mk1mx"]
+[ext_resource type="Texture2D" uid="uid://mi1j1jdu1lqi" path="res://assets/animated sprites/GRABCHOPANIM/GRABCHOPANIM_10.png" id="10_yuv3j"]
+[ext_resource type="Texture2D" uid="uid://bpxwojlrsv0dt" path="res://assets/animated sprites/GRABCHOPANIM/GRABCHOPANIM_11.png" id="11_kqehl"]
+[ext_resource type="Texture2D" uid="uid://ht48mgg1bqn0" path="res://assets/animated sprites/GRABCHOPANIM/GRABCHOPANIM_12.png" id="12_a2ecv"]
+[ext_resource type="Texture2D" uid="uid://gosds3vrqxjt" path="res://assets/animated sprites/GRABCHOPANIM/GRABCHOPANIM_13.png" id="13_2kan7"]
+[ext_resource type="Texture2D" uid="uid://ep58u33hgjtb" path="res://assets/animated sprites/GRABCHOPANIM/GRABCHOPANIM_14.png" id="14_3i2hf"]
+[ext_resource type="Texture2D" uid="uid://k4loxtyr3puu" path="res://assets/animated sprites/GRABCHOPANIM/GRABCHOPANIM_15.png" id="15_7haxb"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_6e611")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_sn41o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_phw8y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_s2j8b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_4un5w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_xnqvb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_qtcxx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_uw02a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_mk1mx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_yuv3j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_kqehl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_a2ecv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_2kan7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_3i2hf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_7haxb")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

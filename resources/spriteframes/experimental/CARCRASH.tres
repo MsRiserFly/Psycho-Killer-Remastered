@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://c2etbxhps2jgr"]
+
+[ext_resource type="Texture2D" uid="uid://c4v04vxoydnvl" path="res://assets/animated sprites/CARCRASH/CARCRASH_01.png" id="1_4uccc"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 24.0,
+"texture": ExtResource("1_4uccc")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

@@ -1,0 +1,170 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bl4fdxpag2etj"]
+
+[ext_resource type="Texture2D" uid="uid://d2g2pg3jfprxr" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_01.png" id="1_1pkjd"]
+[ext_resource type="Texture2D" uid="uid://bofb4hkqs3drw" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_02.png" id="2_wftxc"]
+[ext_resource type="Texture2D" uid="uid://mbd10ujpp77w" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_03.png" id="3_20vg1"]
+[ext_resource type="Texture2D" uid="uid://cgec80i8ip1lm" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_04.png" id="4_tlx1r"]
+[ext_resource type="Texture2D" uid="uid://pw5wl1l5vj0j" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_05.png" id="5_o3nw6"]
+[ext_resource type="Texture2D" uid="uid://c8sjq1rpql0b2" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_06.png" id="6_fbext"]
+[ext_resource type="Texture2D" uid="uid://hlwog2hu2e2d" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_07.png" id="7_71u58"]
+[ext_resource type="Texture2D" uid="uid://bpinjldywbvgl" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_08.png" id="8_t714i"]
+[ext_resource type="Texture2D" uid="uid://d4e383wwpcccm" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_09.png" id="9_j570b"]
+[ext_resource type="Texture2D" uid="uid://de71dcgeocjyf" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_10.png" id="10_wdhdg"]
+[ext_resource type="Texture2D" uid="uid://cgpf6ktxa3dtk" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_11.png" id="11_eoal2"]
+[ext_resource type="Texture2D" uid="uid://r15jddrth2a" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_12.png" id="12_fc7ph"]
+[ext_resource type="Texture2D" uid="uid://kfti24cubfiu" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_13.png" id="13_ftfhd"]
+[ext_resource type="Texture2D" uid="uid://bvb6jqu6gjgvv" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_14.png" id="14_nrxdi"]
+[ext_resource type="Texture2D" uid="uid://d2g350t2w386d" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_15.png" id="15_yt7oc"]
+[ext_resource type="Texture2D" uid="uid://dcmqxqyqa0m1d" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_16.png" id="16_uhy06"]
+[ext_resource type="Texture2D" uid="uid://c3o7ibf8chh7i" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_17.png" id="17_jun67"]
+[ext_resource type="Texture2D" uid="uid://watsln4dwqiu" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_18.png" id="18_j1iqv"]
+[ext_resource type="Texture2D" uid="uid://bfafpocjhvpqf" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_19.png" id="19_tkirr"]
+[ext_resource type="Texture2D" uid="uid://ciua5jo6o5cuj" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_20.png" id="20_5x1yq"]
+[ext_resource type="Texture2D" uid="uid://b8cwkeovnibb1" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_21.png" id="21_7rhuy"]
+[ext_resource type="Texture2D" uid="uid://dih82q2f4e8jf" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_22.png" id="22_ypoo1"]
+[ext_resource type="Texture2D" uid="uid://doyrkg0vqe0am" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_23.png" id="23_deisd"]
+[ext_resource type="Texture2D" uid="uid://clmehcqjatk7l" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_24.png" id="24_0e1sk"]
+[ext_resource type="Texture2D" uid="uid://dslv3t54ikv7h" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_25.png" id="25_tfxxs"]
+[ext_resource type="Texture2D" uid="uid://cuh78bjtpipv4" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_26.png" id="26_pg8qn"]
+[ext_resource type="Texture2D" uid="uid://dmcbvvegcybq6" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_27.png" id="27_scdw5"]
+[ext_resource type="Texture2D" uid="uid://c3bnvrdi0vibc" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_28.png" id="28_5ab6r"]
+[ext_resource type="Texture2D" uid="uid://csreihlbop1s5" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_29.png" id="29_p6pa2"]
+[ext_resource type="Texture2D" uid="uid://clrtp83w23krj" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_30.png" id="30_wdv7k"]
+[ext_resource type="Texture2D" uid="uid://bp5vun3f5y1ya" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_31.png" id="31_5xmbq"]
+[ext_resource type="Texture2D" uid="uid://cv0qayog4v6t6" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_32.png" id="32_s2mnf"]
+[ext_resource type="Texture2D" uid="uid://c8biasfv0uttt" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_33.png" id="33_0aopd"]
+[ext_resource type="Texture2D" uid="uid://nvnqmlpig762" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_34.png" id="34_enlin"]
+[ext_resource type="Texture2D" uid="uid://6nentkpj3snw" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_35.png" id="35_cjrbc"]
+[ext_resource type="Texture2D" uid="uid://d1mxyshxgqrva" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_36.png" id="36_hrgeo"]
+[ext_resource type="Texture2D" uid="uid://osk2p7nkq5np" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_37.png" id="37_bfwhu"]
+[ext_resource type="Texture2D" uid="uid://cnxkmn82csi1q" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_38.png" id="38_r4h6h"]
+[ext_resource type="Texture2D" uid="uid://cjvrk7u22ueic" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_39.png" id="39_2fmpt"]
+[ext_resource type="Texture2D" uid="uid://cbwk87yieh7wm" path="res://assets/animated sprites/TUTORIANIM/TUTORIANIM_40.png" id="40_t7wjx"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_1pkjd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_wftxc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_20vg1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_tlx1r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_o3nw6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_fbext")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_71u58")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_t714i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_j570b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_wdhdg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_eoal2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_fc7ph")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_ftfhd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_nrxdi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_yt7oc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_uhy06")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_jun67")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_j1iqv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_tkirr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_5x1yq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_7rhuy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_ypoo1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_deisd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_0e1sk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_tfxxs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_pg8qn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_scdw5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_5ab6r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_p6pa2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_wdv7k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_5xmbq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_s2mnf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_0aopd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_enlin")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_cjrbc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_hrgeo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_bfwhu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_r4h6h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_2fmpt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_t7wjx")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

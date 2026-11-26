@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://crr2m3nf24l8k"]
+
+[ext_resource type="Texture2D" uid="uid://dybgxh7g7mh6j" path="res://assets/animated sprites/CURPL/CURPL_01.png" id="1_nly76"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_nly76")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

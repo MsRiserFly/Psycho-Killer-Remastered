@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dl2roaefxwsiy"]
+
+[ext_resource type="Texture2D" uid="uid://bf8huhnyoxn1g" path="res://assets/animated sprites/BYCHEV/BYCHEV_01.png" id="1_7w0yq"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_7w0yq")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

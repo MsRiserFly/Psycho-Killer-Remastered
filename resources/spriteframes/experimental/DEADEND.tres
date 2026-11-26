@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://27sgps5xoehq"]
+
+[ext_resource type="Texture2D" uid="uid://dc1k5y7txq7js" path="res://assets/animated sprites/DEADEND/DEADEND_01.png" id="1_mbffi"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_mbffi")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

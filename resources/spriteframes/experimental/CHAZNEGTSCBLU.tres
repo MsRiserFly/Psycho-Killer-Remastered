@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dlyj4bj1oqlme"]
+
+[ext_resource type="Texture2D" uid="uid://c6isod0eahbom" path="res://assets/animated sprites/CHAZNEGTSCBLU/CHAZNEGTSCBLU_01.png" id="1_4rgoo"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_4rgoo")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

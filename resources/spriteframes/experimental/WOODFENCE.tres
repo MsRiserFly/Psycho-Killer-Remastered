@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://c3bucmkf5jois"]
+
+[ext_resource type="Texture2D" uid="uid://bdtorieiwtigw" path="res://assets/animated sprites/WOODFENCE/WOODFENCE_01.png" id="1_bk0lh"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_bk0lh")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

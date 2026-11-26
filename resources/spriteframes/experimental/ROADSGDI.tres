@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://0rq4u1fcgjds"]
+
+[ext_resource type="Texture2D" uid="uid://dq0xofjmryvgi" path="res://assets/animated sprites/ROADSGDI/ROADSGDI_01.png" id="1_page3"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_page3")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

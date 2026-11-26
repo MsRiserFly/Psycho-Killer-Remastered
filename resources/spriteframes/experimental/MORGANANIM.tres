@@ -1,0 +1,58 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cedmwlctaat4r"]
+
+[ext_resource type="Texture2D" uid="uid://bmj3bs0q2h3gi" path="res://assets/animated sprites/MORGANANIM/MORGANANIM_01.png" id="1_whuv8"]
+[ext_resource type="Texture2D" uid="uid://cvb6rcfeyknei" path="res://assets/animated sprites/MORGANANIM/MORGANANIM_02.png" id="2_fulmi"]
+[ext_resource type="Texture2D" uid="uid://ltlyyrtg5jv5" path="res://assets/animated sprites/MORGANANIM/MORGANANIM_03.png" id="3_fpdrp"]
+[ext_resource type="Texture2D" uid="uid://cx6lsflqophb" path="res://assets/animated sprites/MORGANANIM/MORGANANIM_04.png" id="4_772vo"]
+[ext_resource type="Texture2D" uid="uid://ddfj6oksi4fe" path="res://assets/animated sprites/MORGANANIM/MORGANANIM_05.png" id="5_mkrtt"]
+[ext_resource type="Texture2D" uid="uid://bhl4cs51j7rte" path="res://assets/animated sprites/MORGANANIM/MORGANANIM_06.png" id="6_ww60x"]
+[ext_resource type="Texture2D" uid="uid://js050i0t6sbk" path="res://assets/animated sprites/MORGANANIM/MORGANANIM_07.png" id="7_qrj0g"]
+[ext_resource type="Texture2D" uid="uid://rg8ncrfgc3bk" path="res://assets/animated sprites/MORGANANIM/MORGANANIM_08.png" id="8_xxt4c"]
+[ext_resource type="Texture2D" uid="uid://fyt7k1vifulx" path="res://assets/animated sprites/MORGANANIM/MORGANANIM_09.png" id="9_e6vpl"]
+[ext_resource type="Texture2D" uid="uid://dx8lmw6wf3bqa" path="res://assets/animated sprites/MORGANANIM/MORGANANIM_10.png" id="10_58bry"]
+[ext_resource type="Texture2D" uid="uid://d3u6etehhs0f0" path="res://assets/animated sprites/MORGANANIM/MORGANANIM_11.png" id="11_bcter"]
+[ext_resource type="Texture2D" uid="uid://f15ljnjd7ud8" path="res://assets/animated sprites/MORGANANIM/MORGANANIM_12.png" id="12_bus7a"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_whuv8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_fulmi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_fpdrp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_772vo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_mkrtt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_ww60x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_qrj0g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_xxt4c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_e6vpl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_58bry")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_bcter")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_bus7a")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

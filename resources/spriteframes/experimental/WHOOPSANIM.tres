@@ -1,0 +1,46 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cb4bcys5aua8l"]
+
+[ext_resource type="Texture2D" uid="uid://dtkguead0w7ge" path="res://assets/animated sprites/WHOOPSANIM/WHOOPSANIM_01.png" id="1_sbyvw"]
+[ext_resource type="Texture2D" uid="uid://cuqyl7rvoexdj" path="res://assets/animated sprites/WHOOPSANIM/WHOOPSANIM_02.png" id="2_vlqwd"]
+[ext_resource type="Texture2D" uid="uid://d3pwm0j87owim" path="res://assets/animated sprites/WHOOPSANIM/WHOOPSANIM_03.png" id="3_xorgc"]
+[ext_resource type="Texture2D" uid="uid://oksg23m5dn4s" path="res://assets/animated sprites/WHOOPSANIM/WHOOPSANIM_04.png" id="4_ivdnv"]
+[ext_resource type="Texture2D" uid="uid://cgu1pagu4o0wc" path="res://assets/animated sprites/WHOOPSANIM/WHOOPSANIM_05.png" id="5_r4vk4"]
+[ext_resource type="Texture2D" uid="uid://df6qn7tuw25u8" path="res://assets/animated sprites/WHOOPSANIM/WHOOPSANIM_06.png" id="6_hi0ih"]
+[ext_resource type="Texture2D" uid="uid://vtrfinl1h8xn" path="res://assets/animated sprites/WHOOPSANIM/WHOOPSANIM_07.png" id="7_85kb2"]
+[ext_resource type="Texture2D" uid="uid://djalvsshavtg8" path="res://assets/animated sprites/WHOOPSANIM/WHOOPSANIM_08.png" id="8_1guiy"]
+[ext_resource type="Texture2D" uid="uid://bgyv7teqdqgm6" path="res://assets/animated sprites/WHOOPSANIM/WHOOPSANIM_09.png" id="9_r3vcw"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_sbyvw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_vlqwd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_xorgc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ivdnv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_r4vk4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_hi0ih")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_85kb2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_1guiy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_r3vcw")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

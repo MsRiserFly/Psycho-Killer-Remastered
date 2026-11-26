@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://d21wct4fm60o0"]
+
+[ext_resource type="Texture2D" uid="uid://0gnxrefsrwgi" path="res://assets/animated sprites/GAMEORTUTOR/GAMEORTUTOR_01.png" id="1_3dl50"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_3dl50")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

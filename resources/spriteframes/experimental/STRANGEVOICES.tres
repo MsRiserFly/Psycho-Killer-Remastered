@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://vl32rft70v4n"]
+
+[ext_resource type="Texture2D" uid="uid://cooipy1diibtb" path="res://assets/animated sprites/STRANGEVOICES/STRANGEVOICES_01.png" id="1_uqth3"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_uqth3")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

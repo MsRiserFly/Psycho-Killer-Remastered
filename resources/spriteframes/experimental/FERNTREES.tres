@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://d4ab2bv4vwj46"]
+
+[ext_resource type="Texture2D" uid="uid://d4h768vgp4xyp" path="res://assets/animated sprites/FERNTREES/FERNTREES_01.png" id="1_fii2o"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_fii2o")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

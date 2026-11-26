@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bs3ci5uomnlr7"]
+
+[ext_resource type="Texture2D" uid="uid://h7sfr0w7nght" path="res://assets/animated sprites/EMPTYFIELD/EMPTYFIELD_01.png" id="1_vnxua"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_vnxua")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

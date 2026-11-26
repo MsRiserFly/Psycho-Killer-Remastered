@@ -1,0 +1,70 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://ct37vy2rxdjjb"]
+
+[ext_resource type="Texture2D" uid="uid://k2ltmwvv416n" path="res://assets/animated sprites/GRAVEYARDANIM/GRAVEYARDANIM_01.png" id="1_cggkj"]
+[ext_resource type="Texture2D" uid="uid://7hm2ru73diwx" path="res://assets/animated sprites/GRAVEYARDANIM/GRAVEYARDANIM_02.png" id="2_ajp3r"]
+[ext_resource type="Texture2D" uid="uid://c1jrcsas8icds" path="res://assets/animated sprites/GRAVEYARDANIM/GRAVEYARDANIM_03.png" id="3_gbelx"]
+[ext_resource type="Texture2D" uid="uid://c0apg35vnmf53" path="res://assets/animated sprites/GRAVEYARDANIM/GRAVEYARDANIM_04.png" id="4_xesgu"]
+[ext_resource type="Texture2D" uid="uid://hoblidd7xl8u" path="res://assets/animated sprites/GRAVEYARDANIM/GRAVEYARDANIM_05.png" id="5_7s1b8"]
+[ext_resource type="Texture2D" uid="uid://cyvwqp3olrcv0" path="res://assets/animated sprites/GRAVEYARDANIM/GRAVEYARDANIM_06.png" id="6_o0yn1"]
+[ext_resource type="Texture2D" uid="uid://igojufgkw6ga" path="res://assets/animated sprites/GRAVEYARDANIM/GRAVEYARDANIM_07.png" id="7_fecin"]
+[ext_resource type="Texture2D" uid="uid://c8oj728j2wge1" path="res://assets/animated sprites/GRAVEYARDANIM/GRAVEYARDANIM_08.png" id="8_414yi"]
+[ext_resource type="Texture2D" uid="uid://bnqpj6t5jmtae" path="res://assets/animated sprites/GRAVEYARDANIM/GRAVEYARDANIM_09.png" id="9_g8nnk"]
+[ext_resource type="Texture2D" uid="uid://cni7n00epq6dv" path="res://assets/animated sprites/GRAVEYARDANIM/GRAVEYARDANIM_10.png" id="10_3whwn"]
+[ext_resource type="Texture2D" uid="uid://dsmfehtgqeq48" path="res://assets/animated sprites/GRAVEYARDANIM/GRAVEYARDANIM_11.png" id="11_4gwyr"]
+[ext_resource type="Texture2D" uid="uid://bi7835ypl8bpu" path="res://assets/animated sprites/GRAVEYARDANIM/GRAVEYARDANIM_12.png" id="12_0q14s"]
+[ext_resource type="Texture2D" uid="uid://rmtankla6pfi" path="res://assets/animated sprites/GRAVEYARDANIM/GRAVEYARDANIM_13.png" id="13_xi4vj"]
+[ext_resource type="Texture2D" uid="uid://bb8be1r7giovk" path="res://assets/animated sprites/GRAVEYARDANIM/GRAVEYARDANIM_14.png" id="14_wo5fn"]
+[ext_resource type="Texture2D" uid="uid://l8ljipxi2mle" path="res://assets/animated sprites/GRAVEYARDANIM/GRAVEYARDANIM_15.png" id="15_26ndn"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_cggkj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_ajp3r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_gbelx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_xesgu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_7s1b8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_o0yn1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_fecin")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_414yi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_g8nnk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_3whwn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_4gwyr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_0q14s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_xi4vj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_wo5fn")
+}, {
+"duration": 24.0,
+"texture": ExtResource("15_26ndn")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

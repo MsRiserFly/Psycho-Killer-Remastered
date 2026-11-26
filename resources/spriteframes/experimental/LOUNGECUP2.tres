@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bn2myktxbsv0k"]
+
+[ext_resource type="Texture2D" uid="uid://br8t1uwfnn0on" path="res://assets/animated sprites/LOUNGECUP2/LOUNGECUP2_01.png" id="1_uygoy"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_uygoy")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

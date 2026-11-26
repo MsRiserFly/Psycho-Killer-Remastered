@@ -1,0 +1,70 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cnts23jw2a5ib"]
+
+[ext_resource type="Texture2D" uid="uid://bdy54bc1553ko" path="res://assets/animated sprites/BOTLEYPAN/BOTLEYPAN_01.png" id="1_ujvdl"]
+[ext_resource type="Texture2D" uid="uid://de4kn3tpjfg1r" path="res://assets/animated sprites/BOTLEYPAN/BOTLEYPAN_02.png" id="2_wix6v"]
+[ext_resource type="Texture2D" uid="uid://1was0q3xqsr6" path="res://assets/animated sprites/BOTLEYPAN/BOTLEYPAN_03.png" id="3_bn4i4"]
+[ext_resource type="Texture2D" uid="uid://bkv0bms3afp5f" path="res://assets/animated sprites/BOTLEYPAN/BOTLEYPAN_04.png" id="4_sg35g"]
+[ext_resource type="Texture2D" uid="uid://bo6qjps862q3k" path="res://assets/animated sprites/BOTLEYPAN/BOTLEYPAN_05.png" id="5_ntnlh"]
+[ext_resource type="Texture2D" uid="uid://ctpk3mc5wiv4g" path="res://assets/animated sprites/BOTLEYPAN/BOTLEYPAN_06.png" id="6_dwdoy"]
+[ext_resource type="Texture2D" uid="uid://cnijof4ctpt5e" path="res://assets/animated sprites/BOTLEYPAN/BOTLEYPAN_07.png" id="7_b0g2a"]
+[ext_resource type="Texture2D" uid="uid://cwkr0rlwcgrw6" path="res://assets/animated sprites/BOTLEYPAN/BOTLEYPAN_08.png" id="8_yjyjc"]
+[ext_resource type="Texture2D" uid="uid://b0svpk3mb711d" path="res://assets/animated sprites/BOTLEYPAN/BOTLEYPAN_09.png" id="9_1fo01"]
+[ext_resource type="Texture2D" uid="uid://dfe0hhpwmvjdi" path="res://assets/animated sprites/BOTLEYPAN/BOTLEYPAN_10.png" id="10_2lqls"]
+[ext_resource type="Texture2D" uid="uid://5vcjsby21pj4" path="res://assets/animated sprites/BOTLEYPAN/BOTLEYPAN_11.png" id="11_ai26e"]
+[ext_resource type="Texture2D" uid="uid://5j11k2n6p4es" path="res://assets/animated sprites/BOTLEYPAN/BOTLEYPAN_12.png" id="12_iu2y8"]
+[ext_resource type="Texture2D" uid="uid://bq1bi8awc1d68" path="res://assets/animated sprites/BOTLEYPAN/BOTLEYPAN_13.png" id="13_tupik"]
+[ext_resource type="Texture2D" uid="uid://bd8vbp7mvoyhp" path="res://assets/animated sprites/BOTLEYPAN/BOTLEYPAN_14.png" id="14_j2l85"]
+[ext_resource type="Texture2D" uid="uid://fosqnfw2jfh5" path="res://assets/animated sprites/BOTLEYPAN/BOTLEYPAN_15.png" id="15_fbipk"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_ujvdl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_wix6v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_bn4i4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_sg35g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_ntnlh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_dwdoy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_b0g2a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_yjyjc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_1fo01")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_2lqls")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_ai26e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_iu2y8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_tupik")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_j2l85")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_fbipk")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

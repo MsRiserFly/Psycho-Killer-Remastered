@@ -1,0 +1,90 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://hvwwbrs7yd3q"]
+
+[ext_resource type="Texture2D" uid="uid://dtvj1g6p0e42r" path="res://assets/animated sprites/JETSTABANIM/JETSTABANIM_01.png" id="1_bmq0t"]
+[ext_resource type="Texture2D" uid="uid://c4dvafek5g1hy" path="res://assets/animated sprites/JETSTABANIM/JETSTABANIM_02.png" id="2_ua4dl"]
+[ext_resource type="Texture2D" uid="uid://catbvaalgameg" path="res://assets/animated sprites/JETSTABANIM/JETSTABANIM_03.png" id="3_y8mnr"]
+[ext_resource type="Texture2D" uid="uid://bv2dyajfear4c" path="res://assets/animated sprites/JETSTABANIM/JETSTABANIM_04.png" id="4_g8oca"]
+[ext_resource type="Texture2D" uid="uid://ncpn5u6er0pg" path="res://assets/animated sprites/JETSTABANIM/JETSTABANIM_05.png" id="5_kaxjq"]
+[ext_resource type="Texture2D" uid="uid://cxbbfb31fbbxa" path="res://assets/animated sprites/JETSTABANIM/JETSTABANIM_06.png" id="6_rwvi5"]
+[ext_resource type="Texture2D" uid="uid://2xh1ls3b301e" path="res://assets/animated sprites/JETSTABANIM/JETSTABANIM_07.png" id="7_5g2r2"]
+[ext_resource type="Texture2D" uid="uid://cytranp377ohd" path="res://assets/animated sprites/JETSTABANIM/JETSTABANIM_08.png" id="8_hdh2g"]
+[ext_resource type="Texture2D" uid="uid://bxya2fky8wjse" path="res://assets/animated sprites/JETSTABANIM/JETSTABANIM_09.png" id="9_xjjqb"]
+[ext_resource type="Texture2D" uid="uid://bnlcw484u534g" path="res://assets/animated sprites/JETSTABANIM/JETSTABANIM_10.png" id="10_h4v6g"]
+[ext_resource type="Texture2D" uid="uid://cnq8wlknbs2yh" path="res://assets/animated sprites/JETSTABANIM/JETSTABANIM_11.png" id="11_y88pp"]
+[ext_resource type="Texture2D" uid="uid://dusv30n8bwkc5" path="res://assets/animated sprites/JETSTABANIM/JETSTABANIM_12.png" id="12_w5xxw"]
+[ext_resource type="Texture2D" uid="uid://khcrucibmqoq" path="res://assets/animated sprites/JETSTABANIM/JETSTABANIM_13.png" id="13_pfgos"]
+[ext_resource type="Texture2D" uid="uid://dkor4frdy1x0t" path="res://assets/animated sprites/JETSTABANIM/JETSTABANIM_14.png" id="14_4hocf"]
+[ext_resource type="Texture2D" uid="uid://danle8uoj6jhj" path="res://assets/animated sprites/JETSTABANIM/JETSTABANIM_15.png" id="15_rnia7"]
+[ext_resource type="Texture2D" uid="uid://ywpwplg8lcr7" path="res://assets/animated sprites/JETSTABANIM/JETSTABANIM_16.png" id="16_vx1ro"]
+[ext_resource type="Texture2D" uid="uid://dbupc1jn4ullk" path="res://assets/animated sprites/JETSTABANIM/JETSTABANIM_17.png" id="17_atu0v"]
+[ext_resource type="Texture2D" uid="uid://cvtaoe7go4wug" path="res://assets/animated sprites/JETSTABANIM/JETSTABANIM_18.png" id="18_h4npt"]
+[ext_resource type="Texture2D" uid="uid://caigebp2wh123" path="res://assets/animated sprites/JETSTABANIM/JETSTABANIM_19.png" id="19_2g3g7"]
+[ext_resource type="Texture2D" uid="uid://c0qu0rw2h63gs" path="res://assets/animated sprites/JETSTABANIM/JETSTABANIM_20.png" id="20_1lrs5"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_bmq0t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_ua4dl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_y8mnr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_g8oca")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_kaxjq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_rwvi5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_5g2r2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_hdh2g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_xjjqb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_h4v6g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_y88pp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_w5xxw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_pfgos")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_4hocf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_rnia7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_vx1ro")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_atu0v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_h4npt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_2g3g7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_1lrs5")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

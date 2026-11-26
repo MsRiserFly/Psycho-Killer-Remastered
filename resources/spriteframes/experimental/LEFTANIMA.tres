@@ -1,0 +1,50 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://c5sfrjh0f2ahg"]
+
+[ext_resource type="Texture2D" uid="uid://do3l1mqnf12lu" path="res://assets/animated sprites/LEFTANIMA/LEFTANIMA_01.png" id="1_e77pb"]
+[ext_resource type="Texture2D" uid="uid://cag1xxenbsqy0" path="res://assets/animated sprites/LEFTANIMA/LEFTANIMA_02.png" id="2_bc7x1"]
+[ext_resource type="Texture2D" uid="uid://bjc0jyc7tsenv" path="res://assets/animated sprites/LEFTANIMA/LEFTANIMA_03.png" id="3_xmx3c"]
+[ext_resource type="Texture2D" uid="uid://caex5bgu4c2hj" path="res://assets/animated sprites/LEFTANIMA/LEFTANIMA_04.png" id="4_f4b8u"]
+[ext_resource type="Texture2D" uid="uid://cna3vr5atmkoh" path="res://assets/animated sprites/LEFTANIMA/LEFTANIMA_05.png" id="5_hg0cy"]
+[ext_resource type="Texture2D" uid="uid://eblltc1tkwfw" path="res://assets/animated sprites/LEFTANIMA/LEFTANIMA_06.png" id="6_msufj"]
+[ext_resource type="Texture2D" uid="uid://bggw0no4yqyxg" path="res://assets/animated sprites/LEFTANIMA/LEFTANIMA_07.png" id="7_v3nsy"]
+[ext_resource type="Texture2D" uid="uid://cfmk23w2vhawn" path="res://assets/animated sprites/LEFTANIMA/LEFTANIMA_08.png" id="8_g85mp"]
+[ext_resource type="Texture2D" uid="uid://bbc4c8p57jmi0" path="res://assets/animated sprites/LEFTANIMA/LEFTANIMA_09.png" id="9_kudk6"]
+[ext_resource type="Texture2D" uid="uid://c3mqrjm4oqe1c" path="res://assets/animated sprites/LEFTANIMA/LEFTANIMA_10.png" id="10_p2los"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_e77pb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_bc7x1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_xmx3c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_f4b8u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_hg0cy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_msufj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_v3nsy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_g85mp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_kudk6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_p2los")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

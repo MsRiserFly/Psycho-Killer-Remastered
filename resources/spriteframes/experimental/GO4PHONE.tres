@@ -1,0 +1,70 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://320xvuqetft2"]
+
+[ext_resource type="Texture2D" uid="uid://chj8o27mpj6dh" path="res://assets/animated sprites/GO4PHONE/GO4PHONE_01.png" id="1_se7r1"]
+[ext_resource type="Texture2D" uid="uid://b8h6jfxrktqxc" path="res://assets/animated sprites/GO4PHONE/GO4PHONE_02.png" id="2_6gqm2"]
+[ext_resource type="Texture2D" uid="uid://2kcodsn0ki1w" path="res://assets/animated sprites/GO4PHONE/GO4PHONE_03.png" id="3_g81fr"]
+[ext_resource type="Texture2D" uid="uid://dsyux30qsljh" path="res://assets/animated sprites/GO4PHONE/GO4PHONE_04.png" id="4_gwdl4"]
+[ext_resource type="Texture2D" uid="uid://pckwmdmax2pg" path="res://assets/animated sprites/GO4PHONE/GO4PHONE_05.png" id="5_besrt"]
+[ext_resource type="Texture2D" uid="uid://c1mglmlhvtrd2" path="res://assets/animated sprites/GO4PHONE/GO4PHONE_06.png" id="6_bvqlm"]
+[ext_resource type="Texture2D" uid="uid://iv77qdk2afxf" path="res://assets/animated sprites/GO4PHONE/GO4PHONE_07.png" id="7_i6tlq"]
+[ext_resource type="Texture2D" uid="uid://cfcrl46fva32" path="res://assets/animated sprites/GO4PHONE/GO4PHONE_08.png" id="8_ony6o"]
+[ext_resource type="Texture2D" uid="uid://bpfw1lk386mic" path="res://assets/animated sprites/GO4PHONE/GO4PHONE_09.png" id="9_bgddy"]
+[ext_resource type="Texture2D" uid="uid://dx4v8qbjpsylw" path="res://assets/animated sprites/GO4PHONE/GO4PHONE_10.png" id="10_y20sc"]
+[ext_resource type="Texture2D" uid="uid://x74oljxfhvui" path="res://assets/animated sprites/GO4PHONE/GO4PHONE_11.png" id="11_jeeun"]
+[ext_resource type="Texture2D" uid="uid://cji7ljibo1jmb" path="res://assets/animated sprites/GO4PHONE/GO4PHONE_12.png" id="12_8lol6"]
+[ext_resource type="Texture2D" uid="uid://dekxoa7kdnrlu" path="res://assets/animated sprites/GO4PHONE/GO4PHONE_13.png" id="13_v8h0q"]
+[ext_resource type="Texture2D" uid="uid://dnl5vixss5byq" path="res://assets/animated sprites/GO4PHONE/GO4PHONE_14.png" id="14_qxtaw"]
+[ext_resource type="Texture2D" uid="uid://crgpa5j3sb2n5" path="res://assets/animated sprites/GO4PHONE/GO4PHONE_15.png" id="15_p7ovd"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_se7r1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_6gqm2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_g81fr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_gwdl4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_besrt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_bvqlm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_i6tlq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_ony6o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_bgddy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_y20sc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_jeeun")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_8lol6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_v8h0q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_qxtaw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_p7ovd")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://d3jd3853eitxd"]
+
+[ext_resource type="Texture2D" uid="uid://d31s5dsch1asr" path="res://assets/animated sprites/CHEVMUDFIELD/CHEVMUDFIELD_01.png" id="1_txcvn"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_txcvn")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

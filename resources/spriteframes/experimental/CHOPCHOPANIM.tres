@@ -1,0 +1,70 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bcmn4tdbxuw1s"]
+
+[ext_resource type="Texture2D" uid="uid://co3g427hw0jd1" path="res://assets/animated sprites/CHOPCHOPANIM/CHOPCHOPANIM_01.png" id="1_6tywx"]
+[ext_resource type="Texture2D" uid="uid://ddc0ml65kfefq" path="res://assets/animated sprites/CHOPCHOPANIM/CHOPCHOPANIM_02.png" id="2_fg1lm"]
+[ext_resource type="Texture2D" uid="uid://c8t1g8t36g5pm" path="res://assets/animated sprites/CHOPCHOPANIM/CHOPCHOPANIM_03.png" id="3_34ah5"]
+[ext_resource type="Texture2D" uid="uid://bj6w30sfs6ns1" path="res://assets/animated sprites/CHOPCHOPANIM/CHOPCHOPANIM_04.png" id="4_4gl60"]
+[ext_resource type="Texture2D" uid="uid://bf73bb0qt5rge" path="res://assets/animated sprites/CHOPCHOPANIM/CHOPCHOPANIM_05.png" id="5_s8so8"]
+[ext_resource type="Texture2D" uid="uid://urygjnq3br20" path="res://assets/animated sprites/CHOPCHOPANIM/CHOPCHOPANIM_06.png" id="6_0xl81"]
+[ext_resource type="Texture2D" uid="uid://xx60qe3tv2xu" path="res://assets/animated sprites/CHOPCHOPANIM/CHOPCHOPANIM_07.png" id="7_5maqc"]
+[ext_resource type="Texture2D" uid="uid://bwcunnc3s54jw" path="res://assets/animated sprites/CHOPCHOPANIM/CHOPCHOPANIM_08.png" id="8_6huc8"]
+[ext_resource type="Texture2D" uid="uid://dscnhbvqlw0c6" path="res://assets/animated sprites/CHOPCHOPANIM/CHOPCHOPANIM_09.png" id="9_glyfb"]
+[ext_resource type="Texture2D" uid="uid://cdc55yaosci8h" path="res://assets/animated sprites/CHOPCHOPANIM/CHOPCHOPANIM_10.png" id="10_a8y26"]
+[ext_resource type="Texture2D" uid="uid://cy6mpxlprc621" path="res://assets/animated sprites/CHOPCHOPANIM/CHOPCHOPANIM_11.png" id="11_m07d2"]
+[ext_resource type="Texture2D" uid="uid://1xyl0pu8w5qv" path="res://assets/animated sprites/CHOPCHOPANIM/CHOPCHOPANIM_12.png" id="12_237mh"]
+[ext_resource type="Texture2D" uid="uid://d2mccisaluuun" path="res://assets/animated sprites/CHOPCHOPANIM/CHOPCHOPANIM_13.png" id="13_a5gft"]
+[ext_resource type="Texture2D" uid="uid://diw2hqlx3avo7" path="res://assets/animated sprites/CHOPCHOPANIM/CHOPCHOPANIM_14.png" id="14_d0ne6"]
+[ext_resource type="Texture2D" uid="uid://b72j4rs8lddwo" path="res://assets/animated sprites/CHOPCHOPANIM/CHOPCHOPANIM_15.png" id="15_s6uqu"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_6tywx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_fg1lm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_34ah5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_4gl60")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_s8so8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_0xl81")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_5maqc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_6huc8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_glyfb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_a8y26")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_m07d2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_237mh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_a5gft")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_d0ne6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_s6uqu")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

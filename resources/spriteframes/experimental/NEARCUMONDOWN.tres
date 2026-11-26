@@ -1,0 +1,66 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://vu3p7igiuhmu"]
+
+[ext_resource type="Texture2D" uid="uid://b24y4rocgqcl7" path="res://assets/animated sprites/NEARCUMONDOWN/NEARCUMONDOWN_01.png" id="1_1t7os"]
+[ext_resource type="Texture2D" uid="uid://bybmd8qw0u8ls" path="res://assets/animated sprites/NEARCUMONDOWN/NEARCUMONDOWN_02.png" id="2_j7237"]
+[ext_resource type="Texture2D" uid="uid://4ss8nq3tuka7" path="res://assets/animated sprites/NEARCUMONDOWN/NEARCUMONDOWN_03.png" id="3_7dm8o"]
+[ext_resource type="Texture2D" uid="uid://b7rqv06ia8oip" path="res://assets/animated sprites/NEARCUMONDOWN/NEARCUMONDOWN_04.png" id="4_3a3vh"]
+[ext_resource type="Texture2D" uid="uid://dbf6lhju62ynl" path="res://assets/animated sprites/NEARCUMONDOWN/NEARCUMONDOWN_05.png" id="5_sjtd6"]
+[ext_resource type="Texture2D" uid="uid://dwclieuehilcx" path="res://assets/animated sprites/NEARCUMONDOWN/NEARCUMONDOWN_06.png" id="6_7is4q"]
+[ext_resource type="Texture2D" uid="uid://c8m4hptgkdnu6" path="res://assets/animated sprites/NEARCUMONDOWN/NEARCUMONDOWN_07.png" id="7_icoyx"]
+[ext_resource type="Texture2D" uid="uid://cluds103q6ulv" path="res://assets/animated sprites/NEARCUMONDOWN/NEARCUMONDOWN_08.png" id="8_ftfy5"]
+[ext_resource type="Texture2D" uid="uid://dwkqo11m5js7m" path="res://assets/animated sprites/NEARCUMONDOWN/NEARCUMONDOWN_09.png" id="9_61cvm"]
+[ext_resource type="Texture2D" uid="uid://bjlng7tb3wksp" path="res://assets/animated sprites/NEARCUMONDOWN/NEARCUMONDOWN_10.png" id="10_cgt7a"]
+[ext_resource type="Texture2D" uid="uid://c1d7n2qryqr56" path="res://assets/animated sprites/NEARCUMONDOWN/NEARCUMONDOWN_11.png" id="11_m8xdq"]
+[ext_resource type="Texture2D" uid="uid://cav02tt0bll04" path="res://assets/animated sprites/NEARCUMONDOWN/NEARCUMONDOWN_12.png" id="12_dc2dr"]
+[ext_resource type="Texture2D" uid="uid://cx2hqweup2jbc" path="res://assets/animated sprites/NEARCUMONDOWN/NEARCUMONDOWN_13.png" id="13_2ni7o"]
+[ext_resource type="Texture2D" uid="uid://wwybpoag8k38" path="res://assets/animated sprites/NEARCUMONDOWN/NEARCUMONDOWN_14.png" id="14_bpy0l"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_1t7os")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_j7237")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_7dm8o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_3a3vh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_sjtd6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_7is4q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_icoyx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_ftfy5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_61cvm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_cgt7a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_m8xdq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_dc2dr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_2ni7o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_bpy0l")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

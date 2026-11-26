@@ -1,0 +1,70 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cie3ex8bjvmyf"]
+
+[ext_resource type="Texture2D" uid="uid://fdo0vk2uypsu" path="res://assets/animated sprites/FARCUMONDOWN/FARCUMONDOWN_01.png" id="1_8u2yx"]
+[ext_resource type="Texture2D" uid="uid://b1rkjkaw4as8g" path="res://assets/animated sprites/FARCUMONDOWN/FARCUMONDOWN_02.png" id="2_evftw"]
+[ext_resource type="Texture2D" uid="uid://jeyx40g3shq4" path="res://assets/animated sprites/FARCUMONDOWN/FARCUMONDOWN_03.png" id="3_t1egr"]
+[ext_resource type="Texture2D" uid="uid://b471akcp8aqvb" path="res://assets/animated sprites/FARCUMONDOWN/FARCUMONDOWN_04.png" id="4_anf1h"]
+[ext_resource type="Texture2D" uid="uid://cxc3m31jubs4d" path="res://assets/animated sprites/FARCUMONDOWN/FARCUMONDOWN_05.png" id="5_63c8d"]
+[ext_resource type="Texture2D" uid="uid://b7hu67xeb7i3v" path="res://assets/animated sprites/FARCUMONDOWN/FARCUMONDOWN_06.png" id="6_tunjm"]
+[ext_resource type="Texture2D" uid="uid://cv5xe5hxbdsts" path="res://assets/animated sprites/FARCUMONDOWN/FARCUMONDOWN_07.png" id="7_hlt8o"]
+[ext_resource type="Texture2D" uid="uid://d3td83exreyh0" path="res://assets/animated sprites/FARCUMONDOWN/FARCUMONDOWN_08.png" id="8_t7uli"]
+[ext_resource type="Texture2D" uid="uid://c0cdh4x78yif" path="res://assets/animated sprites/FARCUMONDOWN/FARCUMONDOWN_09.png" id="9_gykl0"]
+[ext_resource type="Texture2D" uid="uid://bfblwkyu7cd0q" path="res://assets/animated sprites/FARCUMONDOWN/FARCUMONDOWN_10.png" id="10_snajo"]
+[ext_resource type="Texture2D" uid="uid://cf7ie52jmlhu2" path="res://assets/animated sprites/FARCUMONDOWN/FARCUMONDOWN_11.png" id="11_keu08"]
+[ext_resource type="Texture2D" uid="uid://djtaaagoef01w" path="res://assets/animated sprites/FARCUMONDOWN/FARCUMONDOWN_12.png" id="12_vlghe"]
+[ext_resource type="Texture2D" uid="uid://4wd3tmet4kkl" path="res://assets/animated sprites/FARCUMONDOWN/FARCUMONDOWN_13.png" id="13_pjx8p"]
+[ext_resource type="Texture2D" uid="uid://u15hxfhqragd" path="res://assets/animated sprites/FARCUMONDOWN/FARCUMONDOWN_14.png" id="14_opm4h"]
+[ext_resource type="Texture2D" uid="uid://dvwqh6obfferv" path="res://assets/animated sprites/FARCUMONDOWN/FARCUMONDOWN_15.png" id="15_cydgs"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_8u2yx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_evftw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_t1egr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_anf1h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_63c8d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_tunjm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_hlt8o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_t7uli")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_gykl0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_snajo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_keu08")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_vlghe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_pjx8p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_opm4h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_cydgs")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

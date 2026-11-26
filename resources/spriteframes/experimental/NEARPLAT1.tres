@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bgufoqsr15ape"]
+
+[ext_resource type="Texture2D" uid="uid://baoa3pdvhjk10" path="res://assets/animated sprites/NEARPLAT1/NEARPLAT1_01.png" id="1_pyxse"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_pyxse")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bhxf6gpe4xvpc"]
+
+[ext_resource type="Texture2D" uid="uid://cnary8wjg4om8" path="res://assets/animated sprites/TREEAGAIN/TREEAGAIN_01.png" id="1_jlni5"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_jlni5")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

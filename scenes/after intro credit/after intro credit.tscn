@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dhfmgabgyu228"]
+
+[ext_resource type="Script" uid="uid://dshjr7hbtgdvx" path="res://scripts/custom classes/animated cutscene sprite2d/AnimatedCutsceneSprite2D_sprite_array_transition.gd" id="1_ngplb"]
+[ext_resource type="SpriteFrames" uid="uid://bnnxck23q7ra2" path="res://resources/spriteframes/experimental/TREETOP.tres" id="2_6pykf"]
+[ext_resource type="SpriteFrames" uid="uid://dtxj31okieblt" path="res://resources/spriteframes/experimental/DRIVINGANIM.tres" id="3_ngplb"]
+[ext_resource type="PackedScene" uid="uid://s06gedxnavu3" path="res://scenes/transition scene/amiga transition canvas layer.tscn" id="4_maovi"]
+[ext_resource type="AnimationLibrary" uid="uid://l3dv55cftjqp" path="res://resources/animationplayer/[Globals].res" id="5_00fq1"]
+
+[node name="AfterIntroCredit" type="AnimatedSprite2D" unique_id=353799403]
+script = ExtResource("1_ngplb")
+next_scene_path = "res://scenes/inside car/driving/stoping car.tscn"
+sprite_array = Array[SpriteFrames]([ExtResource("2_6pykf"), ExtResource("3_ngplb")])
+metadata/_custom_type_script = "uid://dshjr7hbtgdvx"
+
+[node name="CanvasLayer" parent="." unique_id=261963564 instance=ExtResource("4_maovi")]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=734934781]
+libraries/ = ExtResource("5_00fq1")

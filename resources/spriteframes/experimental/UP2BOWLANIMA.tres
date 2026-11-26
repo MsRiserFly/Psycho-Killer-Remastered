@@ -1,0 +1,50 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bgitnuak5e6mg"]
+
+[ext_resource type="Texture2D" uid="uid://b5wa25j0d66hj" path="res://assets/animated sprites/UP2BOWLANIMA/UP2BOWLANIMA_01.png" id="1_rov37"]
+[ext_resource type="Texture2D" uid="uid://bo2vqlsv8gpkr" path="res://assets/animated sprites/UP2BOWLANIMA/UP2BOWLANIMA_02.png" id="2_0f03b"]
+[ext_resource type="Texture2D" uid="uid://ceoxtitcfnp2q" path="res://assets/animated sprites/UP2BOWLANIMA/UP2BOWLANIMA_03.png" id="3_dq46p"]
+[ext_resource type="Texture2D" uid="uid://cn462wahx15os" path="res://assets/animated sprites/UP2BOWLANIMA/UP2BOWLANIMA_04.png" id="4_4alno"]
+[ext_resource type="Texture2D" uid="uid://cmio7ewo8ym5h" path="res://assets/animated sprites/UP2BOWLANIMA/UP2BOWLANIMA_05.png" id="5_emyyu"]
+[ext_resource type="Texture2D" uid="uid://bofmugekqynre" path="res://assets/animated sprites/UP2BOWLANIMA/UP2BOWLANIMA_06.png" id="6_efyyp"]
+[ext_resource type="Texture2D" uid="uid://damts5r3gouth" path="res://assets/animated sprites/UP2BOWLANIMA/UP2BOWLANIMA_07.png" id="7_1pcoi"]
+[ext_resource type="Texture2D" uid="uid://cb71cmn6qypph" path="res://assets/animated sprites/UP2BOWLANIMA/UP2BOWLANIMA_08.png" id="8_p22s4"]
+[ext_resource type="Texture2D" uid="uid://cph6gkmxrhe0d" path="res://assets/animated sprites/UP2BOWLANIMA/UP2BOWLANIMA_09.png" id="9_d0bro"]
+[ext_resource type="Texture2D" uid="uid://b2ewrts1w0trg" path="res://assets/animated sprites/UP2BOWLANIMA/UP2BOWLANIMA_10.png" id="10_2vi7u"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_rov37")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_0f03b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_dq46p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_4alno")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_emyyu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_efyyp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_1pcoi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_p22s4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_d0bro")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_2vi7u")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

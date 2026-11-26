@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://chvtljxnikbaf"]
+
+[ext_resource type="Texture2D" uid="uid://bsfycekwhq4uq" path="res://assets/animated sprites/DEADENDREV/DEADENDREV_01.png" id="1_rfwbp"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_rfwbp")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]
