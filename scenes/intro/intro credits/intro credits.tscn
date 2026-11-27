@@ -1,42 +1,18 @@
 [gd_scene format=3 uid="uid://mg5wnk22gmy3"]
 
-[ext_resource type="Script" uid="uid://dshjr7hbtgdvx" path="res://scripts/custom classes/animated cutscene sprite2d/AnimatedCutsceneSprite2D_sprite_array_transition.gd" id="1_t7meh"]
-[ext_resource type="SpriteFrames" uid="uid://cggknxom6g7co" path="res://resources/spriteframes/experimental/ONLINEPANIM.tres" id="2_68s82"]
-[ext_resource type="SpriteFrames" uid="uid://dwyydnhqqrs8m" path="res://resources/spriteframes/experimental/CREDAN01.tres" id="2_qckc4"]
-[ext_resource type="SpriteFrames" uid="uid://d1rcydjvhhi7a" path="res://resources/spriteframes/experimental/CREDAN02.tres" id="3_slnvo"]
-[ext_resource type="SpriteFrames" uid="uid://g7dalxhu2r82" path="res://resources/spriteframes/experimental/D4IFLYINIM.tres" id="3_wxu8o"]
-[ext_resource type="SpriteFrames" uid="uid://cw6vweakgehov" path="res://resources/spriteframes/experimental/CREDAN03.tres" id="4_6rpuq"]
-[ext_resource type="SpriteFrames" uid="uid://cwmsm6c01ghq5" path="res://resources/spriteframes/experimental/ONLINECRED.tres" id="4_rgnq2"]
-[ext_resource type="SpriteFrames" uid="uid://djiwi062uppwi" path="res://resources/spriteframes/experimental/CREDAN04.tres" id="5_6k3kd"]
-[ext_resource type="SpriteFrames" uid="uid://dbxxqif885xre" path="res://resources/spriteframes/experimental/D4ICRED.tres" id="5_t7meh"]
-[ext_resource type="SpriteFrames" uid="uid://v53qujoowng7" path="res://resources/spriteframes/experimental/ADWATTSCRED.tres" id="6_50imw"]
-[ext_resource type="SpriteFrames" uid="uid://ckjr8p1guar0p" path="res://resources/spriteframes/experimental/CREDAN05.tres" id="6_68s82"]
-[ext_resource type="SpriteFrames" uid="uid://ct75cfc4o2l0x" path="res://resources/spriteframes/experimental/CREDAN06.tres" id="7_wxu8o"]
-[ext_resource type="SpriteFrames" uid="uid://8e1vpaw63qwg" path="res://resources/spriteframes/experimental/TRACEYCRED.tres" id="8_o41c8"]
-[ext_resource type="SpriteFrames" uid="uid://bum0sfxemnlkt" path="res://resources/spriteframes/experimental/CREDAN07.tres" id="8_rgnq2"]
-[ext_resource type="SpriteFrames" uid="uid://bqokfjtuui5sm" path="res://resources/spriteframes/experimental/PSYCHOCREDA.tres" id="9_bl7rw"]
-[ext_resource type="SpriteFrames" uid="uid://dguaoya6hyowm" path="res://resources/spriteframes/experimental/CREDAN08.tres" id="9_t7meh"]
-[ext_resource type="SpriteFrames" uid="uid://5jbsjqimhkl5" path="res://resources/spriteframes/experimental/CREDAN09.tres" id="10_h3aca"]
-[ext_resource type="SpriteFrames" uid="uid://dt7uysuw0pqqp" path="res://resources/spriteframes/experimental/CREDAN10.tres" id="11_50imw"]
-[ext_resource type="SpriteFrames" uid="uid://cd2xmocmavpih" path="res://resources/spriteframes/experimental/ATHELCRED.tres" id="16_h3aca"]
-[ext_resource type="Animation" uid="uid://0op5rhxjkcqn" path="res://resources/animationplayer/fade to black amiga.res" id="16_t7meh"]
-[ext_resource type="PackedScene" uid="uid://s06gedxnavu3" path="res://scenes/transition scene/amiga transition canvas layer.tscn" id="16_wxu8o"]
-[ext_resource type="Animation" uid="uid://bnyyku7dwgq20" path="res://resources/animationplayer/transition black to color.res" id="17_h3aca"]
+[ext_resource type="Script" uid="uid://em4t2vtc1fdm" path="res://scripts/custom classes/animated cutscene sprite2d/animated sprite sprite array amiga transition.gd" id="1_kwqss"]
+[ext_resource type="Resource" uid="uid://ccomicrseth7i" path="res://resources/spritearraycollection/intro credit.tres" id="2_28j42"]
 
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_50imw"]
-_data = {
-&"fade to black amiga": ExtResource("16_t7meh"),
-&"transition black to color": ExtResource("17_h3aca")
-}
+[sub_resource type="SpriteFrames" id="SpriteFrames_28j42"]
+animations = [{
+"frames": [],
+"loop": 0,
+"name": &"default",
+"speed": 5.0
+}]
 
-[node name="IntroCredits" type="AnimatedSprite2D" unique_id=530442653]
-animation = &""
-script = ExtResource("1_t7meh")
-next_scene_path = "res://scenes/after intro credit/after intro credit.tscn"
-sprite_array = Array[SpriteFrames]([ExtResource("2_68s82"), ExtResource("3_wxu8o"), ExtResource("4_rgnq2"), ExtResource("5_t7meh"), ExtResource("6_50imw"), ExtResource("8_o41c8"), ExtResource("16_h3aca"), ExtResource("9_bl7rw"), ExtResource("2_qckc4"), ExtResource("3_slnvo"), ExtResource("4_6rpuq"), ExtResource("5_6k3kd"), ExtResource("6_68s82"), ExtResource("7_wxu8o"), ExtResource("8_rgnq2"), ExtResource("9_t7meh"), ExtResource("10_h3aca"), ExtResource("11_50imw")])
-metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
-
-[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1104136629]
-libraries/ = SubResource("AnimationLibrary_50imw")
-
-[node name="CanvasLayer" parent="." unique_id=261963564 instance=ExtResource("16_wxu8o")]
+[node name="IntroCredits" type="AnimatedSprite2D" unique_id=1690785166]
+sprite_frames = SubResource("SpriteFrames_28j42")
+script = ExtResource("1_kwqss")
+sprite_array_collection = ExtResource("2_28j42")
+metadata/_custom_type_script = "uid://c5nni5thhfeew"

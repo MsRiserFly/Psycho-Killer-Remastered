@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="SpriteArrayCollection" format=3 uid="uid://ccomicrseth7i"]
+
+[ext_resource type="SpriteFrames" uid="uid://cggknxom6g7co" path="res://resources/spriteframes/experimental/ONLINEPANIM.tres" id="1_1n1ph"]
+[ext_resource type="SpriteFrames" uid="uid://g7dalxhu2r82" path="res://resources/spriteframes/experimental/D4IFLYINIM.tres" id="2_y37og"]
+[ext_resource type="SpriteFrames" uid="uid://cwmsm6c01ghq5" path="res://resources/spriteframes/experimental/ONLINECRED.tres" id="3_rpvkg"]
+[ext_resource type="SpriteFrames" uid="uid://dbxxqif885xre" path="res://resources/spriteframes/experimental/D4ICRED.tres" id="4_5bk1w"]
+[ext_resource type="SpriteFrames" uid="uid://cd2xmocmavpih" path="res://resources/spriteframes/experimental/ATHELCRED.tres" id="5_bhhva"]
+[ext_resource type="SpriteFrames" uid="uid://v53qujoowng7" path="res://resources/spriteframes/experimental/ADWATTSCRED.tres" id="6_bggd6"]
+[ext_resource type="SpriteFrames" uid="uid://dwyydnhqqrs8m" path="res://resources/spriteframes/experimental/CREDAN01.tres" id="7_4566f"]
+[ext_resource type="SpriteFrames" uid="uid://d1rcydjvhhi7a" path="res://resources/spriteframes/experimental/CREDAN02.tres" id="8_p4n1s"]
+[ext_resource type="SpriteFrames" uid="uid://cw6vweakgehov" path="res://resources/spriteframes/experimental/CREDAN03.tres" id="9_3d5yg"]
+[ext_resource type="SpriteFrames" uid="uid://djiwi062uppwi" path="res://resources/spriteframes/experimental/CREDAN04.tres" id="10_2ifsn"]
+[ext_resource type="SpriteFrames" uid="uid://ckjr8p1guar0p" path="res://resources/spriteframes/experimental/CREDAN05.tres" id="11_0oxdt"]
+[ext_resource type="SpriteFrames" uid="uid://ct75cfc4o2l0x" path="res://resources/spriteframes/experimental/CREDAN06.tres" id="12_q03s3"]
+[ext_resource type="SpriteFrames" uid="uid://bum0sfxemnlkt" path="res://resources/spriteframes/experimental/CREDAN07.tres" id="13_v4vi4"]
+[ext_resource type="SpriteFrames" uid="uid://dguaoya6hyowm" path="res://resources/spriteframes/experimental/CREDAN08.tres" id="14_xopnt"]
+[ext_resource type="SpriteFrames" uid="uid://5jbsjqimhkl5" path="res://resources/spriteframes/experimental/CREDAN09.tres" id="15_vbvqq"]
+[ext_resource type="SpriteFrames" uid="uid://dt7uysuw0pqqp" path="res://resources/spriteframes/experimental/CREDAN10.tres" id="16_jce3l"]
+[ext_resource type="Script" uid="uid://ceo8bhfxnnmqp" path="res://scripts/custom classes/custom resource/sprite_array_collection.gd" id="17_63gvk"]
+
+[resource]
+script = ExtResource("17_63gvk")
+SpriteArray = Array[SpriteFrames]([ExtResource("1_1n1ph"), ExtResource("2_y37og"), ExtResource("3_rpvkg"), ExtResource("4_5bk1w"), ExtResource("5_bhhva"), ExtResource("6_bggd6"), ExtResource("7_4566f"), ExtResource("8_p4n1s"), ExtResource("9_3d5yg"), ExtResource("10_2ifsn"), ExtResource("11_0oxdt"), ExtResource("12_q03s3"), ExtResource("13_v4vi4"), ExtResource("14_xopnt"), ExtResource("15_vbvqq"), ExtResource("16_jce3l")])
+metadata/_custom_type_script = "uid://ceo8bhfxnnmqp"

@@ -1,23 +1,11 @@
 [gd_scene format=3 uid="uid://3fq5n3soxmwf"]
 
 [ext_resource type="Script" uid="uid://b30nr52lxsfu5" path="res://scripts/custom classes/animation player/animation_player_interactive.gd" id="1_8i7s3"]
+[ext_resource type="Animation" uid="uid://0op5rhxjkcqn" path="res://resources/animationplayer/fade to black amiga.res" id="1_cmdb6"]
 [ext_resource type="SpriteFrames" uid="uid://bjxsfs6jk3uwu" path="res://resources/spriteframes/experimental/NEWSPAPERANIM.tres" id="2_mglfj"]
+[ext_resource type="Animation" uid="uid://bnyyku7dwgq20" path="res://resources/animationplayer/transition black to color.res" id="2_qpp1s"]
 [ext_resource type="Script" uid="uid://c5nni5thhfeew" path="res://scripts/custom classes/animated cutscene sprite2d/animated_sprite_2d_single.gd" id="3_gpruw"]
-
-[sub_resource type="Animation" id="Animation_8i7s3"]
-length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("EscapeEnding/AnimatedCutsceneSprite2D_single:frame")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [0]
-}
+[ext_resource type="PackedScene" uid="uid://s06gedxnavu3" path="res://scenes/transition scene/amiga transition canvas layer.tscn" id="6_7byjd"]
 
 [sub_resource type="Animation" id="Animation_mglfj"]
 resource_name = "new_animation"
@@ -26,7 +14,7 @@ step = 0.083333336
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("EscapeEnding/AnimatedCutsceneSprite2D_single:frame")
+tracks/0/path = NodePath("../AnimatedCutsceneSprite2D_single:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -38,16 +26,22 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_gpruw"]
 _data = {
-&"RESET": SubResource("Animation_8i7s3"),
-&"new_animation": SubResource("Animation_mglfj")
+&"fade to black amiga": ExtResource("1_cmdb6"),
+&"new_animation": SubResource("Animation_mglfj"),
+&"transition black to color": ExtResource("2_qpp1s")
 }
 
-[node name="EscapeEnding" type="AnimationPlayer" unique_id=1486138082]
-libraries/ = SubResource("AnimationLibrary_gpruw")
-script = ExtResource("1_8i7s3")
-metadata/_custom_type_script = "uid://b30nr52lxsfu5"
-
-[node name="AnimatedCutsceneSprite2D_single" type="AnimatedSprite2D" parent="." unique_id=817400390]
+[node name="AnimatedCutsceneSprite2D_single" type="AnimatedSprite2D" unique_id=817400390]
 sprite_frames = ExtResource("2_mglfj")
 script = ExtResource("3_gpruw")
 metadata/_custom_type_script = "uid://c5nni5thhfeew"
+
+[node name="EscapeEnding" type="AnimationPlayer" parent="." unique_id=1486138082]
+libraries/ = SubResource("AnimationLibrary_gpruw")
+autoplay = &"fade to black amiga"
+script = ExtResource("1_8i7s3")
+metadata/_custom_type_script = "uid://b30nr52lxsfu5"
+
+[node name="CanvasLayer" parent="." unique_id=261963564 instance=ExtResource("6_7byjd")]
+
+[editable path="CanvasLayer"]

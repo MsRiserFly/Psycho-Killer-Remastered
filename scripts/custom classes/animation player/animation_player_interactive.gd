@@ -26,9 +26,9 @@ func _ready() -> void:
 	
 	
 func _on_animationplayer_finished(anim_name: StringName):
-	if next_scene_path_animationplayer:
-		get_tree().change_scene_to_file(next_scene_path_animationplayer)
-
+	#if next_scene_path_animationplayer:
+		#SimpleTransition.change_scene_to(next_scene_path_animationplayer)
+	pass
 #func _unhandled_input(event: InputEvent) -> void:
 	#if event.is_action_pressed('ui_accept'):
 		#animation_finished.emit(current_animation)
