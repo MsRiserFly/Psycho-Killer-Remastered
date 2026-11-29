@@ -1,9 +1,13 @@
 extends AnimatedSprite2D
 class_name AnimatedCutsceneSprite2D_single
 
+@export_file("*.tscn") var next_scene_path
+
 func _ready() -> void:
 	fit_to_viewport()
-
+	play()
+	if not animation_finished.is_connected(_on_finished_animation):
+		animation_finished.connect(_on_finished_animation)
 
 func fit_to_viewport():
 	if sprite_frames:
@@ -38,3 +42,9 @@ func fit_to_viewport_spriteframe(_sprite_frames : SpriteFrames):
 
 			scale = Vector2(scale_x, scale_y)
 			position = viewport_size / 2
+
+func _on_finished_animation():
+	if next_scene_path:
+		AmigaTransition.change_scene_to(next_scene_path)
+	else:
+		print("No next scene path assigned for ", get_tree().current_scene.get_path())

@@ -145,10 +145,10 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("35_npvgc")
 }, {
-"duration": 1.0,
+"duration": 24.0,
 "texture": ExtResource("36_dd04c")
 }],
 "loop": 0,
 "name": &"default",
-"speed": 6.0
+"speed": 12.0
 }]

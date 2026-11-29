@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dprmk5iohqlja"]
+
+[ext_resource type="Script" uid="uid://ufi4lln7jkoy" path="res://scripts/custom classes/animated cutscene sprite with transition/animated cutscene sprite with transition.gd" id="1_31xtp"]
+[ext_resource type="SpriteFrames" uid="uid://bum0sfxemnlkt" path="res://resources/spriteframes/experimental/CREDAN07.tres" id="2_jh5yk"]
+
+[node name="Credan07" type="AnimatedSprite2D" unique_id=387669675]
+script = ExtResource("1_31xtp")
+next_scene_path = "res://scenes/experimental/intro credit/CREDAN08.tscn"
+sprite_array = Array[SpriteFrames]([ExtResource("2_jh5yk")])

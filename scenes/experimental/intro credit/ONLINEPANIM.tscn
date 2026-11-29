@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dxd20u5w1wvy6"]
+
+[ext_resource type="Script" uid="uid://ufi4lln7jkoy" path="res://scripts/custom classes/animated cutscene sprite with transition/animated cutscene sprite with transition.gd" id="1_ldem3"]
+[ext_resource type="SpriteFrames" uid="uid://cggknxom6g7co" path="res://resources/spriteframes/experimental/ONLINEPANIM.tres" id="2_r0suj"]
+
+[node name="Onlinepanim" type="AnimatedSprite2D" unique_id=1590198212]
+script = ExtResource("1_ldem3")
+next_scene_path = "res://scenes/experimental/intro credit/D4IFLYINIM.tscn"
+sprite_array = Array[SpriteFrames]([ExtResource("2_r0suj")])

@@ -13,10 +13,9 @@ func _ready() -> void:
 	
 	if _check_for_valid_spriteframe():
 		fit_to_viewport_spriteframe(sprite_array_collection.SpriteArray[0])
-		_start_spriteframe_experiment()
-
-func next_animation():
-	pass
+		#_start_spriteframe_experiment()
+		sprite_frames =  sprite_array_collection.SpriteArray[current_index_sprite_array]
+		play('default')
 
 func _start_spriteframe_experiment():
 	var sprite_array :Array[SpriteFrames] = sprite_array_collection.SpriteArray
@@ -28,6 +27,7 @@ func _start_spriteframe_experiment():
 
 	
 func _on_animation_finished():
+	print(current_index_sprite_array)
 	var sprite_array = sprite_array_collection.SpriteArray
 	current_index_sprite_array += 1
 	if current_index_sprite_array < sprite_array.size():
@@ -36,8 +36,8 @@ func _on_animation_finished():
 		print("cutscene finished")
 
 func _transition_to_next_scene():
-	#AmigaTransition.change_sprite_frame_to(sprite_array_collection.SpriteArray[current_index_sprite_array])
-	sprite_array_collection.SpriteArray[current_index_sprite_array]
+	AmigaTransition.change_sprite_frame_to(sprite_array_collection.SpriteArray[current_index_sprite_array])
+	#sprite_frames = sprite_array_collection.SpriteArray[current_index_sprite_array]
 	if not is_playing():
 		play()
 	pass

@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://djtbw2yn7y5jd"]
 
 [ext_resource type="SpriteFrames" uid="uid://bv8oliqghmf08" path="res://resources/spriteframes/experimental/PEDALS.tres" id="1_4ch6u"]
-[ext_resource type="Script" uid="uid://c5nni5thhfeew" path="res://scripts/custom classes/animated cutscene sprite2d/animated_sprite_2d_single.gd" id="2_4ch6u"]
 [ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://scripts/custom classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="2_axuwj"]
+[ext_resource type="Script" uid="uid://dji5vhrwnxp4y" path="res://scenes/inside car/driving/stoping_car.gd" id="2_qcea8"]
 [ext_resource type="Script" uid="uid://b30nr52lxsfu5" path="res://scripts/custom classes/animation player/animation_player_interactive.gd" id="4_qcea8"]
 
 [sub_resource type="Animation" id="Animation_qcea8"]
@@ -28,7 +28,8 @@ _data = {
 
 [node name="Driving" type="AnimatedSprite2D" unique_id=1335041831]
 sprite_frames = ExtResource("1_4ch6u")
-script = ExtResource("2_4ch6u")
+script = ExtResource("2_qcea8")
+next_scene_path = "uid://ba6sxl70t6sho"
 metadata/_custom_type_script = "uid://c5nni5thhfeew"
 
 [node name="InteractiveChoiceArea2D" type="Area2D" parent="." unique_id=861819489]
@@ -41,6 +42,7 @@ polygon = PackedVector2Array(92, -182, 55, -95, 131, 20, 219, -44, 189, -155)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1071769902]
 libraries/ = SubResource("AnimationLibrary_xr615")
+autoplay = &"new_animation"
 script = ExtResource("4_qcea8")
 next_scene_path_animationplayer = "res://scenes/inside car/driving/car explosion.tscn"
 metadata/_custom_type_script = "uid://b30nr52lxsfu5"

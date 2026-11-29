@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://5tu82uxavd6y"]
+
+[ext_resource type="Script" uid="uid://ufi4lln7jkoy" path="res://scripts/custom classes/animated cutscene sprite with transition/animated cutscene sprite with transition.gd" id="1_abuym"]
+[ext_resource type="SpriteFrames" uid="uid://dtxj31okieblt" path="res://resources/spriteframes/experimental/DRIVINGANIM.tres" id="2_8d8ro"]
+
+[node name="Drivinganim" type="AnimatedSprite2D" unique_id=1648273624]
+script = ExtResource("1_abuym")
+next_scene_path = "res://scenes/inside car/driving/stoping car.tscn"
+sprite_array = Array[SpriteFrames]([ExtResource("2_8d8ro")])

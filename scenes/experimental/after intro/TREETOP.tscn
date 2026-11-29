@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bdvjfei5d7gpy"]
+
+[ext_resource type="Script" uid="uid://ufi4lln7jkoy" path="res://scripts/custom classes/animated cutscene sprite with transition/animated cutscene sprite with transition.gd" id="1_jyt0c"]
+[ext_resource type="SpriteFrames" uid="uid://bnnxck23q7ra2" path="res://resources/spriteframes/experimental/TREETOP.tres" id="2_d27y8"]
+
+[node name="Treetop" type="AnimatedSprite2D" unique_id=1088754625]
+script = ExtResource("1_jyt0c")
+next_scene_path = "res://scenes/experimental/after intro/DRIVINGANIM.tscn"
+sprite_array = Array[SpriteFrames]([ExtResource("2_d27y8")])

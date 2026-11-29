@@ -8,19 +8,22 @@ func _spriteframe_changer_based_on_array():
 	_configure_spriteframes()
 	#play it
 	pause()
-	animation_player.play('transition black to color')
+	if index_sprite_array == 0:
+		AmigaTransition.start_transition()
+	else:
+		AmigaTransition.end_transition()
 	#await animation_player.animation_finished
 	play()
 
 
 func _on_animation_finished():
 	pause()
-	animation_player.play('fade to black amiga')
+	AmigaTransition.start_transition()
 	#animation_player.animation_finished
 	#if sprite_array.size()-1 > index_sprite_array:
 	await _next_animation()
 	pause()
-	animation_player.play('transition black to color')
+	AmigaTransition.end_transition()
 	await animation_player.animation_finished
 	play()
 

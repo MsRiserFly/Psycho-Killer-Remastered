@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cwl0d5fvjs2ti"]
+
+[ext_resource type="Script" uid="uid://dxvtcp4hjtshp" path="res://scripts/editor scripts/spriteframes to animated_sprite scene.gd" id="1_67ero"]
+[ext_resource type="SpriteFrames" uid="uid://bnnxck23q7ra2" path="res://resources/spriteframes/experimental/TREETOP.tres" id="2_g1fdw"]
+[ext_resource type="SpriteFrames" uid="uid://dtxj31okieblt" path="res://resources/spriteframes/experimental/DRIVINGANIM.tres" id="3_ikpim"]
+[ext_resource type="Script" uid="uid://ceo8bhfxnnmqp" path="res://scripts/custom classes/custom resource/sprite_array_collection.gd" id="4_byurh"]
+
+[sub_resource type="Resource" id="Resource_4q40q"]
+script = ExtResource("4_byurh")
+SpriteArray = Array[SpriteFrames]([ExtResource("2_g1fdw"), ExtResource("3_ikpim")])
+metadata/_custom_type_script = "uid://ceo8bhfxnnmqp"
+
+[node name="spriteframes to scene" type="Node" unique_id=540538040]
+script = ExtResource("1_67ero")
+sprite_array_collection = SubResource("Resource_4q40q")
+output_export_path_scene = "res://scenes/experimental/after intro"

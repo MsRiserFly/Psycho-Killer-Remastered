@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cqll6f2qlwt67"]
+
+[ext_resource type="Script" uid="uid://ufi4lln7jkoy" path="res://scripts/custom classes/animated cutscene sprite with transition/animated cutscene sprite with transition.gd" id="1_2npne"]
+[ext_resource type="SpriteFrames" uid="uid://dbxxqif885xre" path="res://resources/spriteframes/experimental/D4ICRED.tres" id="2_pj2bk"]
+
+[node name="D4icred" type="AnimatedSprite2D" unique_id=1340885882]
+script = ExtResource("1_2npne")
+next_scene_path = "res://scenes/experimental/intro credit/ATHELCRED.tscn"
+sprite_array = Array[SpriteFrames]([ExtResource("2_pj2bk")])

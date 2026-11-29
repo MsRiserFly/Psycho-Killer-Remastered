@@ -3,16 +3,7 @@
 [ext_resource type="Script" uid="uid://em4t2vtc1fdm" path="res://scripts/custom classes/animated cutscene sprite2d/animated sprite sprite array amiga transition.gd" id="1_kwqss"]
 [ext_resource type="Resource" uid="uid://ccomicrseth7i" path="res://resources/spritearraycollection/intro credit.tres" id="2_28j42"]
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_28j42"]
-animations = [{
-"frames": [],
-"loop": 0,
-"name": &"default",
-"speed": 5.0
-}]
-
 [node name="IntroCredits" type="AnimatedSprite2D" unique_id=1690785166]
-sprite_frames = SubResource("SpriteFrames_28j42")
 script = ExtResource("1_kwqss")
 sprite_array_collection = ExtResource("2_28j42")
 metadata/_custom_type_script = "uid://c5nni5thhfeew"

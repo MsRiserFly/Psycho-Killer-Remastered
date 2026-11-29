@@ -29,7 +29,7 @@ shape = SubResource("RectangleShape2D_qetgx")
 
 [node name="Begin game" type="Area2D" parent="." unique_id=123261459]
 script = ExtResource("1_ebefg")
-next_choiced_scene = "uid://mg5wnk22gmy3"
+next_choiced_scene = "uid://dxd20u5w1wvy6"
 metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Begin game" unique_id=1307534689]

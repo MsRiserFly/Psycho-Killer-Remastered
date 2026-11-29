@@ -3,8 +3,6 @@
 [ext_resource type="Texture2D" uid="uid://dup84xqecgp1e" path="res://assets/animated sprites/DASHCNTR/DASHCNTR_01.png" id="1_or1nd"]
 [ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://scripts/custom classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="2_q06qm"]
 [ext_resource type="Script" uid="uid://dwwe8yhg574qa" path="res://scripts/custom classes/interactive choice area2d/intractivechoice with transition.gd" id="3_l7a4y"]
-[ext_resource type="PackedScene" uid="uid://s06gedxnavu3" path="res://scenes/transition scene/amiga transition canvas layer.tscn" id="3_qry45"]
-[ext_resource type="AnimationLibrary" uid="uid://bhm665genenpx" path="res://resources/animationplayer/.res" id="5_4q8l8"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qetgx"]
 size = Vector2(183, 142)
@@ -41,9 +39,3 @@ metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 [node name="key switch collison" type="CollisionShape2D" parent="key switch" unique_id=519164533]
 position = Vector2(785.5, 481)
 shape = SubResource("RectangleShape2D_qetgx")
-
-[node name="CanvasLayer" parent="." unique_id=261963564 instance=ExtResource("3_qry45")]
-
-[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1054584739]
-libraries/ = ExtResource("5_4q8l8")
-autoplay = &"transition black to color"
