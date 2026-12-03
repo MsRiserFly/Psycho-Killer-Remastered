@@ -11,4 +11,4 @@ func _input_event(viewport: Viewport, event: InputEvent, shape_idx: int) -> void
 
 func _go_to_choiced_scene():
 	if next_choiced_scene:
-		get_tree().change_scene_to_file(next_choiced_scene)
+		AmigaTransition.change_scene_to(next_choiced_scene)

@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://gf156pepmem0"]
 
 [ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://scripts/custom classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="1_ebefg"]
+[ext_resource type="Script" uid="uid://bukah5ukk3h8w" path="res://scripts/load checkpoint/continue checkpoint.gd" id="2_ad11d"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_5hgee"]
 load_path = "res://.godot/imported/frame_1.png-0ec18d347689b42dc5a1b4b918074c86.ctex"
@@ -10,6 +11,9 @@ size = Vector2(293, 115)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xsilq"]
 size = Vector2(293, 115)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wrvch"]
+size = Vector2(292, 105)
 
 [node name="MainMenu" type="TextureRect" unique_id=931137821]
 anchors_preset = 15
@@ -35,3 +39,39 @@ metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Begin game" unique_id=1307534689]
 position = Vector2(923, 558.5)
 shape = SubResource("RectangleShape2D_xsilq")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1392508487]
+layout_mode = 0
+offset_left = 771.0
+offset_top = 335.0
+offset_right = 1061.0
+offset_bottom = 438.0
+mouse_filter = 2
+color = Color(1, 1, 1, 0.39215687)
+
+[node name="Label" type="Label" parent="ColorRect" unique_id=1836372220]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -127.5
+offset_top = -39.5
+offset_right = 127.5
+offset_bottom = 39.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.7490196)
+theme_override_constants/shadow_offset_x = -2
+theme_override_constants/shadow_offset_y = 4
+theme_override_constants/shadow_outline_size = 13
+theme_override_font_sizes/font_size = 58
+text = "Continue"
+
+[node name="Continue" type="Area2D" parent="." unique_id=318511894]
+script = ExtResource("2_ad11d")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Continue" unique_id=2107928878]
+position = Vector2(916, 386.5)
+shape = SubResource("RectangleShape2D_wrvch")
